@@ -5,7 +5,40 @@
     <link>https://lucianoglave.github.io/finance-digest-feed/newsletters.xml</link>
     <description>Recaps of the newsletters you follow</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:28:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:22:49 +0000</lastBuildDate>
+    <item>
+      <title>everything to read instead of doomscroll this week by @stephthefounder
+ (December 7)</title>
+      <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160</link>
+      <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160</guid>
+      <author>Steph The Founder (newsletter)</author>
+      <category>Tech &amp; AI</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Category:</strong> Tech &amp; AI &nbsp;|&nbsp; <strong>Score:</strong> 7/10 &nbsp;|&nbsp; <strong>Creator:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160">📰 Open original</a></p><hr/><h3>Category</h3>
+<p>Tech &amp; AI</p>
+<h3>Core Thesis</h3>
+<p>This newsletter roundup covers major developments in AI security, tech regulation, and startup funding while also addressing a serious community tragedy. The issue emphasizes staying informed on consequential tech news while maintaining perspective on what truly matters.</p>
+<h3>Key Points</h3>
+<li>Anthropic and OpenAI jointly disclosed that unreleased AI models found weaknesses in internet encryption mathematics, though they emphasize no immediate public threat and the discovery doesn&apos;t affect newer NIST post-quantum standards; migration to new standards accelerated to first half of 2027.</li>
+<li>Jensen Huang testified before Congress twice regarding Nvidia chip smuggling to China, acknowledging chips were being diverted while maintaining Nvidia compliance with export laws and proposing stronger safeguards including chip-tracking software.</li>
+<li>Apple will pay publishers (AP, BBC, CNN, The Guardian, Washington Post) for news content that Siri summarizes in AI-generated answers.</li>
+<li>Jeff Dean&apos;s startup Discovery Loop raised $1.2 billion in its seed round to build AI agents for automating scientific experiments; the 43-person team reports completing 5,000+ automated improvement loops.</li>
+<li>Three featured startups raised significant funding: Rangeview ($43M Series A for aerospace metal casting robotics), Ora ($Series A for AI-usable websites), and TerraFirma ($290M Series B for remote robotic excavation).</li>
+<li>Spotify Wrapped introduced &quot;Audio Twin&quot; feature pairing listeners with music taste matches internationally, sharing city, age, and star sign anonymously.</li>
+<h3>Studies &amp; Articles</h3>
+<li>&quot;Who&apos;s the Happiest and Why?&quot; by Robert J. Vallerand et al.: Examines what creates happiness and fulfillment in successful people.</li>
+<li>&quot;Ruminations and Flow: Why Do People with a More Harmonious Passion Experience Higher Well-Being?&quot; by Carpentier, J. et al.: Harmonious passion correlates with higher well-being than obsessive passion.</li>
+<li>&quot;On the Role of Passion for Work in Burnout: A Process Model&quot; by Vallerand, R. J. et al.: Explores the relationship between different types of work passion and burnout.</li>
+<li>&quot;The Psychology of Passion: A Meta-Analytical Review of a Decade of Research on Intrapersonal Outcomes&quot; by Curran, T. et al.: Synthesizes research on passion&apos;s psychological effects.</li>
+<li>&quot;How Will You Measure Your Life?&quot; by Clayton M. Christensen: Framework for defining success and fulfillment beyond financial metrics.</li>
+<li>&quot;The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria&apos;s Romance Scammers&quot;: Narrative nonfiction exploring the human stories behind online romance scams.</li>
+<h3>Takeaways</h3>
+<li>Monitor the cryptography transition timeline (first half of 2027) as organizations migrate to post-quantum encryption standards; this represents significant infrastructure change despite current non-emergency status.</li>
+<li>Consider distinguishing between &quot;harmonious&quot; and &quot;obsessive&quot; passion in your own work to avoid burnout while maintaining ambition and success.</li>
+<li>Remain skeptical of viral tech claims on social media; verify information through primary sources rather than accepting sensationalized interpretations (referenced in the encryption fear-mongering example).</li>
+<h3>Relevance Score</h3>
+<p>7</p>]]></description>
+    </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
  (November 30)</title>
