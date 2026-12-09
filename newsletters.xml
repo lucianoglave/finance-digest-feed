@@ -5,7 +5,34 @@
     <link>https://lucianoglave.github.io/finance-digest-feed/newsletters.xml</link>
     <description>Recaps of the newsletters you follow</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:22:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:29:52 +0000</lastBuildDate>
+    <item>
+      <title>Stop testing everything your AI builds yourself</title>
+      <link>https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself</link>
+      <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself</guid>
+      <author>CatGPT (newsletter)</author>
+      <category>Tech &amp; AI</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Category:</strong> Tech &amp; AI &nbsp;|&nbsp; <strong>Score:</strong> 8/10 &nbsp;|&nbsp; <strong>Creator:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself">📰 Open original</a></p><hr/><h3>Category</h3>
+<p>Tech &amp; AI</p>
+<h3>Core Thesis</h3>
+<p>Instead of manually testing AI-generated code yourself, you can give your AI access to an emulator or runtime environment to test and iterate autonomously. This approach dramatically accelerates development cycles by allowing AI to identify and fix bugs without human intervention between each iteration.</p>
+<h3>Key Points</h3>
+<li>Parth built OpenCube (a mobile puzzle app) using an AI coding agent with emulator access, completing something complex in 40 minutes with just three prompts</li>
+<li>By giving AI the ability to run and interact with its own code, development iterations increased from three to four per day to approximately three per hour</li>
+<li>The emulator approach eliminates the manual testing loop where developers download builds, identify bugs, explain problems, and wait for fixes</li>
+<li>This principle applies beyond mobile apps to websites, internal tools, and any software that AI can execute and interact with</li>
+<li>Human review remains valuable for assessing usability and intuitiveness, but should focus on quality rather than basic functionality verification</li>
+<li>The technical barriers to building with AI are disappearing, making project conception rather than implementation the primary challenge</li>
+<h3>Studies &amp; Articles</h3>
+<p>None mentioned.</p>
+<h3>Takeaways</h3>
+<li>If building side projects with AI assistance, set up an emulator or virtual environment for your AI to access, then prompt it to test its own code iteratively rather than manually downloading and testing each version yourself</li>
+<li>Structure prompts to have AI run the application, identify bugs, make fixes, and re-test autonomously—reserve your time for deciding what to build and evaluating the final quality</li>
+<li>Consider exploring Google&apos;s Gemini 4 and AI Antigravity tools which include iteration-focused features like /grill-me for idea refinement and /goal for autonomous agent objective tracking</li>
+<h3>Relevance Score</h3>
+<p>8</p>]]></description>
+    </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
  (December 7)</title>
