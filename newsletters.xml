@@ -5,7 +5,7 @@
     <link>https://lucianoglave.github.io/finance-digest-feed/newsletters.xml</link>
     <description>Recaps of the newsletters you follow</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:51:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:10:26 +0000</lastBuildDate>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
  (December 14)</title>
@@ -76,27 +76,33 @@
       <link>https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself</link>
       <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself</guid>
       <author>CatGPT (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>Instead of manually testing AI-generated code yourself, you can give your AI access to an emulator or runtime environment to test and iterate autonomously. This approach dramatically accelerates development cycles by allowing AI to identify and fix bugs without human intervention between each iteration.</p>
-<p>**Key Points**</p>
-<p>- Parth built OpenCube (a mobile puzzle app) using an AI coding agent with emulator access, completing something complex in 40 minutes with just three prompts</p>
-<p>- By giving AI the ability to run and interact with its own code, development iterations increased from three to four per day to approximately three per hour</p>
-<p>- The emulator approach eliminates the manual testing loop where developers download builds, identify bugs, explain problems, and wait for fixes</p>
-<p>- This principle applies beyond mobile apps to websites, internal tools, and any software that AI can execute and interact with</p>
-<p>- Human review remains valuable for assessing usability and intuitiveness, but should focus on quality rather than basic functionality verification</p>
-<p>- The technical barriers to building with AI are disappearing, making project conception rather than implementation the primary challenge</p>
-<p>**Studies &amp; Articles**</p>
-<p>None mentioned.</p>
-<p>**Takeaways**</p>
-<p>- If building side projects with AI assistance, set up an emulator or virtual environment for your AI to access, then prompt it to test its own code iteratively rather than manually downloading and testing each version yourself</p>
-<p>- Structure prompts to have AI run the application, identify bugs, make fixes, and re-test autonomously—reserve your time for deciding what to build and evaluating the final quality</p>
-<p>- Consider exploring Google&apos;s Gemini 4 and AI Antigravity tools which include iteration-focused features like /grill-me for idea refinement and /goal for autonomous agent objective tracking</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/stop-testing-everything-your-ai-builds-yourself">📰 Open original</a></p><hr/><p>If you&apos;re using AI to build an app, website, or side project, you&apos;ve probably realized that getting AI to write the code is only half the battle. You still have to actually TEST the thing.</p>
+<p>In practice, that means opening what your AI built, clicking around, finding bugs or unexpected behavior, explaining what&apos;s broken, and waiting for AI to fix it… then doing it all over again. This loop is super important to make sure you&apos;re not pushing slop to your customers, but for anyone building something after their 9–5 all that testing and iteration can easily eat up all of your (already limited) free time.</p>
+<p>Luckily for us at Cat Labs, and now for you, one of our members,[ Parth (@parthintelligence)]( shared a really clever workaround to speeding up that development cycle</p>
+<p>### The hack is to give your AI a way to see what it&apos;s building</p>
+<p>[Parth was building a mobile app called OpenCube]( which lets users interact with a digital puzzle cube and track their solving time. Instead of constantly downloading newly developed versions of the app onto his phone to test them, Parth had his AI coding agent work inside an emulator (essentially a virtual phone running on his computer).</p>
+<p>With access to the emulator, his AI could actually run the app, interact with it, identify bugs, fix them, and test again all by itself all while Parth was doing other things. Thanks to this working method, Parth said he got something working in only 40 minutes and just three prompts (!!) for something pretty complex. Even wilder, he estimated he&apos;d gone from three or four iterations per day testing manually to roughly three iterations per hour.</p>
+<p>The really cool part is that this principle isn&apos;t limited to mobile apps. You can use the same approach when building pretty much any software your AI can run and interact with.</p>
+<p>## **Steal this prompt for your next project**</p>
+<p>Whether you&apos;re building a mobile app, a website, or some little internal tool, try adding this to your next AI coding session.</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>Think about how most of us use AI coding tools right now. We ask AI to build something. It tells us it&apos;s done. We go check its work, find things that are broken, and start another conversation explaining what needs to change. We&apos;re basically acting as the QA department for our own AI.</p>
+<p>Parth&apos;s approach lets AI work through more of those iterations on its own. Instead of interrupting you after every change, it can test what it built, figure out what went wrong, and keep going until it&apos;s ready for your review. Of course, you&apos;ll still want to review the final experience yourself. AI testing isn&apos;t perfect, especially when it comes to whether something actually feels intuitive or useful. But your time should be spent deciding what to build and whether it&apos;s GOOD, rather than repeatedly checking whether it even works. If you&apos;ve been building a side project in your spare time, this is going to be a pretty meaningful difference in your productivity.</p>
+<p>Happy building!</p>
+<p>———————————————————————————</p>
+<p>_Sponsored_</p>
+<p>**Presented by Google**</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>One of the coolest things about AI right now is that the technical barriers to building are disappearing. That means the hardest part now is increasingly figuring out WHAT you want to build.</p>
+<p>A few weeks ago, we hosted the Google team at Cat Labs for an evening of AI experimentation and some good old-fashioned arts and crafts. The team showed us how the latest Gemini 4 models in Google Antigravity can help turn even the vaguest ideas into working projects, with tools like /grill-me to help flesh out your ideas and /goal to keep an agent iterating toward your objective.</p>
+<p>Some of us got hands-on with arts and crafts, making physical vision boards to visualize what we wanted to bring into the world, while others dove straight into Google Antigravity to experiment with new ideas, build websites, and prototype products. It was a fun reminder of how many different ways there are to get started bringing an idea to life!</p>
+<p>If you&apos;ve got an idea you&apos;ve been sitting on, check out [Google&apos;s AI tools to start bringing it to life](</p>
+<p>———</p>
+<p>You are reading a plain text version of this post. For the best experience, copy and paste this link in your browser to view the post online:</p>]]></description>
     </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
@@ -104,32 +110,69 @@
       <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This newsletter roundup covers major developments in AI security, tech regulation, and startup funding while also addressing a serious community tragedy. The issue emphasizes staying informed on consequential tech news while maintaining perspective on what truly matters.</p>
-<p>**Key Points**</p>
-<p>- Anthropic and OpenAI jointly disclosed that unreleased AI models found weaknesses in internet encryption mathematics, though they emphasize no immediate public threat and the discovery doesn&apos;t affect newer NIST post-quantum standards; migration to new standards accelerated to first half of 2027.</p>
-<p>- Jensen Huang testified before Congress twice regarding Nvidia chip smuggling to China, acknowledging chips were being diverted while maintaining Nvidia compliance with export laws and proposing stronger safeguards including chip-tracking software.</p>
-<p>- Apple will pay publishers (AP, BBC, CNN, The Guardian, Washington Post) for news content that Siri summarizes in AI-generated answers.</p>
-<p>- Jeff Dean&apos;s startup Discovery Loop raised $1.2 billion in its seed round to build AI agents for automating scientific experiments; the 43-person team reports completing 5,000+ automated improvement loops.</p>
-<p>- Three featured startups raised significant funding: Rangeview ($43M Series A for aerospace metal casting robotics), Ora ($Series A for AI-usable websites), and TerraFirma ($290M Series B for remote robotic excavation).</p>
-<p>- Spotify Wrapped introduced &quot;Audio Twin&quot; feature pairing listeners with music taste matches internationally, sharing city, age, and star sign anonymously.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- &quot;Who&apos;s the Happiest and Why?&quot; by Robert J. Vallerand et al.: Examines what creates happiness and fulfillment in successful people.</p>
-<p>- &quot;Ruminations and Flow: Why Do People with a More Harmonious Passion Experience Higher Well-Being?&quot; by Carpentier, J. et al.: Harmonious passion correlates with higher well-being than obsessive passion.</p>
-<p>- &quot;On the Role of Passion for Work in Burnout: A Process Model&quot; by Vallerand, R. J. et al.: Explores the relationship between different types of work passion and burnout.</p>
-<p>- &quot;The Psychology of Passion: A Meta-Analytical Review of a Decade of Research on Intrapersonal Outcomes&quot; by Curran, T. et al.: Synthesizes research on passion&apos;s psychological effects.</p>
-<p>- &quot;How Will You Measure Your Life?&quot; by Clayton M. Christensen: Framework for defining success and fulfillment beyond financial metrics.</p>
-<p>- &quot;The Yahoo Boys: Love, Deception, and the Real Lives of Nigeria&apos;s Romance Scammers&quot;: Narrative nonfiction exploring the human stories behind online romance scams.</p>
-<p>**Takeaways**</p>
-<p>- Monitor the cryptography transition timeline (first half of 2027) as organizations migrate to post-quantum encryption standards; this represents significant infrastructure change despite current non-emergency status.</p>
-<p>- Consider distinguishing between &quot;harmonious&quot; and &quot;obsessive&quot; passion in your own work to avoid burnout while maintaining ambition and success.</p>
-<p>- Remain skeptical of viral tech claims on social media; verify information through primary sources rather than accepting sensationalized interpretations (referenced in the encryption fear-mongering example).</p>
-<p>**Relevance Score**</p>
-<p>7</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-160">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>i’m devastated by jacky liang’s murder and death. this isn’t my normal type of content and i don’t even know what to say, but as someone who’s experienced and witnessed this kind of violence first hand, my heart hurts extra for his family, my fellow asian american community members, and my fellow new yorkers.</p>
+<p>it’s devastating he was killed in such a gruesome way. that it took the mayor’s office an entire week to issue a statement and is still prioritizing a tax the rich protest tomorrow (lol). that the 12-year old murder suspect was 8 days short of being 13, and how that apparently matters in the case of murder. that all 3 attackers have had criminal histories (including felony assaults) with seemingly little consequence (similarly outraging that the man who murdered 62 year old Jin Yu on November 20 had dozens of prior arrests, including just 2 days before).</p>
+<p>if you want to support:</p>
+<p>i’ve donated, and you can donate to his family here:</p>
+<p>sign petitions here:</p>
+<p>1. Justice for Jie Cai Liang — Stop the Violence Against Asian Americans : demands a thorough hate-crime investigation, juvenile justice reform and equal protection for Asian Americans</p>
+<p>2. Justice for Jie Cai Liang — Request a Different Presiding Judge : calls for an independent review of Judge Craig Walker’s handling of the case and reassignment to another judge</p>
+<p>3. Demand Justice for Jacky and Enforce Stricter Penalties on Youth Crime</p>
+<p>remember other victims:</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies:</p>
+<p>Rangeview : Uses robotics and digital tools to manufacture complex metal castings for aerospace, defense and energy customers. Raised a $43 million Series A led by Sequoia Capital</p>
+<p>Job openings can be found here</p>
+<p>Ora : Helps businesses make their websites usable by AI agents for tasks like booking and purchasing. Raised a Series A led by Bessemer Venture Partners</p>
+<p>Job openings can be found here</p>
+<p>TerraFirma : Retrofits construction machinery so remotely supervised robotic fleets can handle excavation and other earthmoving work. Raised a $290 million Series B at a $2.9 billion valuation led by Felicis</p>
+<p>Job openings can be found here</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Vuon (AI data-query verification) 🔍 → $10M Seed (Job openings here )</p>
+<p>Narrative (risk &amp; compliance reviews) 📋 → $30M Total funding (Job openings here )</p>
+<p>Petual (automated audit testing) 🧾 → $25M Series A (Job openings here )</p>
+<p>Eon (cloud backup &amp; recovery) ☁️ → $250M Financing (Job openings here )</p>
+<p>Kernel (cloud browsers for AI agents) 🌐 → $60M Series B (Job openings here )</p>
+<p>Aikido Security (code &amp; cloud security) 🛡️ → $370M Series C (Job openings here )</p>
+<p>🤓 Best things to read instead of doomscrolling</p>
+<p>i’ve recently become interested in what makes people both successful/ambitious and happy/fulfilled, and started posting a series about it called ‘Rich in Life’ last week! here’s the research/reading i’ve referenced so far:</p>
+<p>Who’s the Happiest and Why? by Robert J. Vallerand et al.: episode 2 of Rich in Life series</p>
+<p>1. Ruminations and Flow: Why Do People with a More Harmonious Passion Experience Higher Well-Being? by Carpentier, J. et al.</p>
+<p>2. On the Role of Passion for Work in Burnout: A Process Model by Vallerand, R. J. et al.</p>
+<p>3. The Psychology of Passion: A Meta-Analytical Review of a Decade of Research on Intrapersonal Outcomes by Curran, T. et al</p>
+<p>How Will You Measure Your Life? by Clayton M. Christensen: episode 1 of Rich in Life series</p>
+<p>for anyone else who also loves narrative nonfiction, i LOVED The Yahoo Boys : Love, Deception, and the Real Lives of Nigeria’s Romance Scammers (i loved it so much that i was recommended it on Thursday, and finished it entirely by the end of the weekend)</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Anthropic and OpenAI say AI found weaknesses in internet encryption. In a joint statement Saturday, the labs said testing unreleased models uncovered weaknesses in the mathematics behind some cryptography.</p>
+<p>Despite the fear-mongering on X (that also conveniently resulted in a nice lil stock boost for Cloudflare, lol), they say this isn’t an immediate public threat and doesn’t affect NIST’s post-quantum standards (the newer encryption standards they’re accelerating toward) but they’re withholding the methods and moving their own migration forward to the first half of 2027.</p>
+<p>The NSA separately urged national-security systems to accelerate the transition. A serious infrastructure story; the public disclosures don’t establish that everyone’s encrypted messages can now be read.</p>
+<p>(who did this 😭 couldn’t stop laughing)</p>
+<p>Jensen Huang faced Congress twice last week over Nvidia chips reaching China. He gave a closed-door House interview Tuesday, then testified publicly before the Senate Banking Committee Thursday. The key points:</p>
+<p>Chip smuggling: In the House interview, Huang acknowledged chips were being smuggled and diverted to China, while maintaining Nvidia complied with US export laws. He also said he routinely deletes messages. The transcript details came out Friday.</p>
+<p>What he told senators: Huang acknowledged he hadn’t fully appreciated Nvidia’s geopolitical role and outlined stronger safeguards, including chip-tracking software. He denied selling restricted chips to customers Nvidia believed were diverting them to China.</p>
+<p>(also Aliaba, sorry)</p>
+<p>Apple will pay publishers for the news Siri summarizes. Partners include AP, BBC, CNN, The Guardian and The Washington Post, whose reporting will feed into Siri’s AI answers alongside links to sources</p>
+<p>Spotify Wrapped now gives you an “Audio Twin.” The new feature anonymously pairs eligible adult listeners with someone in another country who shares their music taste. It shows details including their city, age, and star sign 🤩</p>
+<p>Jeff Dean’s new startup raised $1.2B. That’s the seed round (!). Discovery Loop, co-founded by the former Google chief scientist, is building AI to automate experiments and solve problems in science and engineering. Radical Ventures and Khosla Ventures led the round, with Alphabet also participating. The 43-person team says its agents have completed 5,000+ automated improvement loops on models and infrastructure, though commercially useful discoveries remain to be demonstrated.</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>new york magazine culturati 50 party 👏 every time i go to a media event i wish tech would use all their money to make our events just as cool (think: more beautiful art/decor/vibe, less patagonia 🙃)</p>
+<p>you can thank your amazon driver and they’ll get a tip (with no cost to you!). do it by typing ‘thank my driver’ in your amazon search bar</p>
+<p>as an introvert (already) burned out from holiday party season, i spent my saturday talking to absolutely no one (except this kind shop keeper of freebird books &amp; goods - a used bookstore GEM that i can’t believe i didn’t know about sooner).</p>
+<p>i bought three fiction books 🫡 holiday season ready</p>
+<p>there’s f u money and then there’s f u money:</p>
+<p>incredibly impressive / the future of entrepreneurship etc etc but also apparently this is an app that lets you pretend you’re talking to fake hot people (and fake “men who listen” apparently):</p>
+<p>another PSA to not believe everything you read on the internet:</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
@@ -137,57 +180,116 @@
       <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-f9c</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-f9c</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-f9c">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This issue explores how equity distribution by major founders is reshaping attention, political behavior, and corporate influence, while simultaneously covering critical developments in AI safety, regulation, and market dynamics. The overarching message is that ownership structures—particularly stock distribution to populations—function as attention mechanisms with far-reaching implications for voting, consumer behavior, and data privacy.</p>
-<p>**Key Points**</p>
-<p>- Elon Musk is distributing SpaceX shares to children, echoing similar initiatives by Anthropic (public benefit fund) and Dell ($250 per child pledge), with 90% of Dell&apos;s accounts still unclaimed.</p>
-<p>- A Finnish study found that shareholding—independent of wealth received—influenced voting behavior through an &quot;attention mechanism,&quot; with shareholders more likely to follow company news and vote accordingly, suggesting ownership drives political engagement beyond financial incentives.</p>
-<p>- Anthropic and OpenAI have delayed releasing their strongest AI models due to safety concerns, with Anthropic delaying its next model training by at least six weeks for security work.</p>
-<p>- AI shopping referrals showed 68% higher purchase conversion rates than non-AI visits during Black Friday, with AI referral traffic doubling year-over-year.</p>
-<p>- Tidal is removing fully AI-generated music from its platform after detecting 43% of delivered tracks were AI-generated, with 96% of AI-tagged tracks receiving zero streams.</p>
-<p>- State attorneys general challenged Character.AI&apos;s asset auction due to privacy concerns involving 21+ million U.S. user chat histories, including 2.1 million minors&apos; accounts.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- **Finnish shareholding study** (authors not specified): Being a shareholder influences political voting behavior through increased attention to company-related news, independent of wealth accumulated.</p>
-<p>- **&quot;A.I. Is His Wingman&quot;** (New York Times): Explores the practice of recording dates and requesting AI feedback for self-improvement, raising questions about AI&apos;s role in personal relationships.</p>
-<p>- **Adobe Black Friday analysis**: AI service referrals demonstrated 68% higher purchase conversion rates compared to non-AI traffic, though causation remains unclear.</p>
-<p>**Takeaways**</p>
-<p>- Monitor the implications of broad-based equity distribution (SpaceX, Anthropic, Dell models) as a potential shift in how corporations influence shareholder attention, voting behavior, and political engagement at scale.</p>
-<p>- Download your LinkedIn connections data before December 2026, as the platform will remove email addresses and job descriptions from connection files, reducing data portability.</p>
-<p>- Stay informed on AI safety developments at major labs (OpenAI, Anthropic) and regulatory action around data privacy in AI-powered services, particularly regarding minors&apos; data.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-f9c">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>Underrated story: Elon Musk is giving a share of spacex to every kid (YAY) and other founders were quick to give kudos / imply they wanted to do the same thing. This is in ethos similar to the formerly announced ‘Anthropic public benefit fund’ (which is funded by anthropic stock and increases based on Anthropic valuation milestones) and Dell’s $250 per child pledge (and apparently 90% of accounts are still unclaimed - what!).</p>
+<p>As someone whose entire page is dedicated to the power of equity, I love this trend (and hope it continues!). I’ve also been thinking about the implications of what happens when a substantial part of the US population holds [SpaceX] or certain stocks.</p>
+<p>For example, this Finnish study found that being a shareholder (even of stock that the person didn’t willingly buy) actually did influence how they voted politically. What’s the most interesting to me is that it didn’t have anything to do with wealth. They had 2 groups - both that got wealth but group 1 didn’t get shares whereas group 2 did get shares - and the vote influence only happened in the latter group that had shares. The theory is attention - aka being a shareholder of [SpaceX] makes you more likely to pay attention to news tied to that business and vote (positively) accordingly.</p>
+<p>And this is super interesting (!). We have all heard how “attention is the most important currency” especially as it pertains to social media, businesses, politics, and more. And even in this situation where it seems to be about money/ownership, perhaps even this is actually more about the ‘most important currency’: attention (and therefore influence).</p>
+<p>happy (belated) Thanksgiving! Genuinely I’m thankful to you all for supporting my journey over the last ~2 years, and thank you x 2 to everyone who chatted with us last week + for continuing to sign up for Shortlist 🧡 if you’re getting ready for a new job search and/or are thinking about startup jobs, join the waitlist here . (!!)</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies (a lighter week because of Thanksgiving understandably!):</p>
+<p>Sierra : Builds AI agents that handle customer conversations and complete service tasks for businesses. Raised a $1.75 billion Series F at a $30 billion valuation, co-led by Greenoaks and Lightspeed Venture Partners</p>
+<p>Job openings can be found here</p>
+<p>Marlowe : Builds and operates AI inference infrastructure optimized for chips from multiple manufacturers. Raised $277 million in seed financing at a reported $1.15 billion valuation led by Accel</p>
+<p>Job openings can be found here</p>
+<p>Embo : Develops world-model AI that trains robots to perform physical tasks and adapt to unfamiliar situations. Raised a $110 million seed round led by Andreessen Horowitz</p>
+<p>Job openings can be found here</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Dante Security (AI-agent accountability) 🛡️ → $10M Seed (Job openings here )</p>
+<p>Supertake (AI-built stock portfolios) 📈 → $20M Seed (Job openings here )</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Anthropic and OpenAI are holding back models over safety concerns. Some employees fear their strongest unreleased systems can’t be safely controlled, Axios reports. OpenAI says it has withheld models while strengthening safeguards, and Anthropic’s CEO said Monday that training its next model was delayed by at least six weeks for safety and security work.</p>
+<p>AI agents are doing way more shopping (as evidenced by a strong Black Friday). Adobe says visits arriving from AI services had a 68% higher purchase conversion rate than non-AI visits, while AI referral traffic doubled year over year. This measures people clicking through to retailers—not bots independently doing the shopping—and doesn’t prove AI caused the difference. Still, for brands, getting recommended inside a chatbot is becoming a customer-acquisition question worth paying attention to.</p>
+<p>Tidal is kicking fully AI-generated music off its platform (!!). Tidal says 43% of tracks delivered over the past 90 days were detected as fully generated, and 96% of its AI-tagged tracks received no streams in the last three months. (The last time I surveyed you all about AI music, 96% of you said you agreed AI music should be disclosed, so I suspect many of you will like this decision!)</p>
+<p>What happens to your private conversations when your chatbot goes bankrupt? State attorneys general are challenging Character.AI’s proposed December 1 asset auction, which California says includes chat histories from more than 21 million U.S. accounts, including over 2.1 million registered to minors. They argue the proposed terms don’t adequately protect users’ sensitive data. A judge has since approved a lead bidder with a $10M opening bid , after its financial backer was disclosed</p>
+<p>Apple and OpenAI are now accusing each other of stealing trade secrets 🫠. OpenAI has countersued Apple, alleging it stole confidential information and pressured suppliers not to work on future OpenAI devices. Apple denies the allegations. The countersuit follows Apple’s own lawsuit accusing OpenAI of taking its technology to develop consumer hardware, which OpenAI denies.</p>
+<p>🤝 Cool things from this community</p>
+<p>[new experiment!] every week I want to highlight cool projects, opportunities, fundings, etc from this community! these are free and are curated for things that are the most helpful/inspiring/interesting for other members of this group. for more context and to submit any cool projects etc, please see here ! (they’ll be reviewed on a rolling basis every Sunday(ish))</p>
+<p>2 exciting initiative from dear friends this week! (who are also great examples of people who are corporate/tech/-adjacent who built their own careers from passions and hustle):</p>
+<p>for my fellow new yorkers, barbelle is a new weightlifting studio for women opening in Tribeca early next year 🙃 i’m lucky to be a small angel. fun fact - jamie (the founder) &amp; i met because i reached out to her on tiktok years ago (much much before i started creating my own content). she’s inspiring in a million ways i could name, so follow barbelle + her here!</p>
+<p>for anyone equally as obsessed with sun damage prevention 🙋🏻♀️, you’ll love Kinnik</p>
+<p>founded by victoria &lt;3</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>cue “we did it!” - elle woods from legally blonde (bravo forbes! 👏 lol)</p>
+<p>download your LinkedIn connections! As of Dec 2026 (some say Dec 1, or Dec 20? unclear), your connections files won’t include email addresses + JDs (annoying, and somewhat unsurprising because every company is trying to protect their own data / network effects rn). Download yours (after logging in) here</p>
+<p>A.I. Is His Wingman (NY Times): I haven’t been sent an article as much as this one, maybe ever 🤪. Would you go on a 2nd date with someone who records their dates and asks Claude for feedback on how to improve? Most of you seem to say no:</p>
+<p>an insane accusation if true (and huge questions around what it means / what happens if/when everyone is getting 90% of their information from 2 dominant LLMs):</p>
+<p>inspired by this tweet, i asked my ai what it would want to do with any ‘free time’ i give it and this is what it said. new 30 day experiment?? stay tuned 🤪</p>
+<p>thank you for making me feel less guilty:</p>
+<p>tiktok comments strike again:</p>
+<p>(so true. except my dad, who loves pickleball 🤪)</p>
+<p>happy (belated) thanksgiving y’all! i said it above but i’ll say it again - extra grateful for you (!)</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>Anthropic’s millionaire employees, Jensen returns, and everything to read instead of doomscroll by @stephthefounde…</title>
       <link>https://stephmui.substack.com/p/anthropics-millionaire-employees</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/anthropics-millionaire-employees</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/anthropics-millionaire-employees">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This week demonstrated why equity ownership—not just high salaries—is the path to wealth creation in the modern economy, exemplified by Anthropic creating thousands of paper millionaires in just five years. The issue argues that traditional paycheck-based wealth generation is becoming obsolete as AI and startup valuations accelerate, making equity participation essential for financial security.</p>
-<p>**Key Points**</p>
-<p>- Anthropic&apos;s IPO closed at $93.5 billion in gross proceeds ($91.6 billion to the company), creating an estimated 1,000+ millionaires among employees with average holdings of $20-100M, including recent hires from the last 1-2 years.</p>
-<p>- Jensen Huang returned as NVIDIA CEO just 11 days after his resignation announcement following pressure from Trump and investors, though the board&apos;s foreign intelligence investigation remains ongoing.</p>
-<p>- Claude AI helped mathematician Levent Alpöge release a proof addressing the Riemann Hypothesis (unsolved for 167 years), marking the first instance of AI discovering genuinely new mathematics rather than solving known problems.</p>
-<p>- Over $4.1 billion in venture funding closed this week across AI companies including Genesis AI ($500M Series A), Isomorphic Labs ($5B Series C), and Corma ($125M Series A).</p>
-<p>- GTA VI generated $3.79 billion in first-day retail sales, demonstrating the enduring power of synchronized cultural moments despite fragmented digital media landscape.</p>
-<p>- The broader market declined with Nasdaq down 5.3% and S&amp;P 500 and Dow both over 10% below recent highs despite Anthropic&apos;s strong IPO.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- &quot;I loved you before the IPO&quot; by Sol Lee (Neptune): An interactive tool calculating spousal financial entitlements from tech employee wealth at companies like Anthropic.</p>
-<p>- Interlock by Ramya Ravichandran: An interactive map visualizing connections between AI investors, companies, and decision-makers to illustrate the concentrated network effects in AI funding.</p>
-<p>**Takeaways**</p>
-<p>- If seeking wealth creation, prioritize equity ownership in high-growth startups over salary negotiation, as the gap between paycheck-only compensation and equity-based wealth is widening structurally across the economy.</p>
-<p>- Monitor the Anthropic IPO&apos;s secondary effects on startup compensation benchmarking and employee retention strategies across AI companies competing for talent.</p>
-<p>- Watch how AI&apos;s capability to generate novel mathematics (not just answer known questions) reshapes fundamental research fields and academic career paths over the next 2-5 years.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/anthropics-millionaire-employees">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>AI (and especially Anthropic / its employees!!) had a huge week and it’s proof why seeking ownership (vs prestige or a high salary) is the future</p>
+<p>i will say upfront: Anthropic is a once in a lifetime company both in scale + speed, so this is far from normal. the underrated story is how much wealth was generated not just for its founders (typical) but for its employees</p>
+<p>i made a video about this last week :</p>
+<p>- anthropic was founded just five years ago</p>
+<p>- is set to create thousands of paper millionaires with an average of $20-100M (even for people who just joined in the last 1-2 years)</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>
+<p>wealth generation is / has been shifting to people who own things (see this video i made about a recent speech by a Federal Reserve governor) - generating wealth from just a paycheck is getting increasingly more difficult</p>
+<p>and that’s why i talk so much about equity (whether joining a startup - shoutout shortlist!, starting a company, investing)</p>
+<p>—</p>
+<p>as always thank you to everyone who’s signed up for shortlist and our user interviews! we are doing more from 10-1pm tomorrow and wednesday if you have any interest in meeting us about your tech job search and providing feedback (and we hope to have you leave with a list of companies you’re excited to apply to!). you can sign up here . please only sign up if you:</p>
+<p>have a resume (even if slightly outdated, but needs to have all work experience/employers)</p>
+<p>if you are actively looking for a full-time startup role (otherwise unlikely to be interesting/relevant for you)</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>This week’s featured companies:</p>
+<p>Isomorphic Labs : Uses AI to design new medicines and develop its own drug pipeline. Raised a $5 billion Series C, co-led by Greenoaks and Sequoia Capital.</p>
+<p>Job openings here .</p>
+<p>Genesis AI : Builds general-purpose robots and the AI that helps them handle objects and perform physical work. Raised a $500 million Series A at a $3.5 billion post-money valuation, co-led by Premji Invest, Khosla Ventures and Eclipse.</p>
+<p>Careers here .</p>
+<p>Boltz : Builds AI tools that help scientists design proteins and small molecules for new medicines. Raised a $110 million Series A, led by Bessemer Venture Partners.</p>
+<p>Careers here .</p>
+<p>Some bonus companies from this week’s funding roundup:</p>
+<p>Linq (messaging infrastructure for businesses and AI agents) 💬 → $90M Series B, led by a16z, at a $1B valuation (Careers ).</p>
+<p>Corma (AI cybersecurity investigators) 🛡️ → $125M Series A, led by NEA, at a $1B valuation (Careers ).</p>
+<p>Mirendil (AI agents for frontier AI research) 🧠 → $1B Series A, co-led by Kleiner Perkins and Clearlake Capital (Careers ).</p>
+<p>LanceDB (data infrastructure for images, video, audio and AI) 🗂️ → $57.5M Series B, co-led by Bessemer and Innovation Endeavors (Careers ).</p>
+<p>First Person Labs / Second (personal context that travels between your AI agents) 🧩 → $10M seed led by a16z, according to its founder’s announcement (Careers ).</p>
+<p>General Flash (domestic production of critical metals) ⚙️ → $128M across seed + Series A equity, with backers including Lux Capital, Construct Capital and Overmatch (Careers ).</p>
+<p>Knit Health (AI to help care teams coordinate treatment and referrals) 🩺 → $35M Series A, led by NEA (Careers ).</p>
+<p>Humyn Labs (real-world training data for robots) 🤖 → $47M total: $26M Series A equity led by Accel + $21M venture debt led by Lighthouse Canton (Careers ).</p>
+<p>Thank you for reading! Subscribe for free and receive this every week automatically in your inbox &lt;3</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>NVIDIA pulled an OpenAI 🙃 because Jensen Huang is officially back as Nvidia’s CEO - 11 whole days after resigning . Nvidia announced his return Monday after a unanimous board vote, following pressure from Trump and investors. The board says input from senior U.S. officials reassured it that his return poses no national security risk, but its investigation into whether he was targeted by foreign intelligence is still ongoing.</p>
+<p>Anthropic’s IPO closed with $93.5 billion in gross proceeds (!!). About $91.6 billion went to the company before fees and expenses; the rest went to selling shareholders. A separate $26 billion private placement brought the combined total to $119.5 billion</p>
+<p>The broader market still sold off Friday : the Nasdaq fell 5.3% and the S&amp;P 500 and Dow were both more than 10% below their recent highs</p>
+<p>Its roadshow presentation is interesting (!) sadly the original video was taken down:</p>
+<p>Claude helped tackle a math mystery that had stood for 167 years. The Riemann Hypothesis is about the hidden order of prime numbers (2, 3, 5, 7, 11…). Their spacing looks irregular, but the hypothesis puts a precise limit on how far their overall distribution can stray from what mathematicians predict.</p>
+<p>Mathematician Levent Alpöge released a proof on November 20, crediting Claude with crucial mathematical ideas and independent experts and proof-checking software have since verified it. Why this is a big deal: AI helped discover new mathematics, according to Alpöge (not just answer a question humans already knew how to solve)</p>
+<p>GTA VI generated an estimated $3.79 billion in first-day retail sales , according to Take-Two. (side note: despite all the AI generated content out there + the fact that the internet has re-organized itself in niche communities, it’s interesting when something like this - or a documentary like You Can See Everything) garners this amount of synchronous attention. can’t say i’m in this demo, however lol)</p>
+<p>🤝 Cool things from this community</p>
+<p>a couple of projects from the community inbox, on a fitting theme this week: who owns what 👀</p>
+<p>(note: unless explicitly stated these are not endorsements. please do your own research before spending time or money. building something you’d like to share? submit it here .)</p>
+<p>“I loved you before the IPO” by Sol Lee from Neptune : curious about how much money you’re entitled to if you married an Anthropic (or otherwise successful) tech employee? (or if you’re the tech employee, how much you’d owe to your spouse in the case of marriage/divorce??)</p>
+<p>Sol describes this as a game for the partners of people getting rich from Anthropic (or many other hot AI tech companies) 🙃 check it out here:</p>
+<p>Interlock by Ramya Ravichandran : an interesting interactive map of the money and people shaping AI (!). Explore connections between investors, companies and decision-makers, with filters for money, people and organization type (TLDR: this is all very incestuous, lol)</p>
+<p>🤪 Just because / for fun</p>
+<p>a reminder that a lot on the internet is paid for:</p>
+<p>(i don’t know if this specific claim is real, but considering i’ve gotten offers from even large reputable companies to post things like this with no “paid post” disclosure, I’d be 0% surprised)</p>
+<p>for any other nathan fielder fans (!!) i haven’t seen this yet, but on my thanksgiving weekend watch list</p>
+<p>under-discussed fact (i made a video about how prestige - and traditional credentials like ivy league names - is dying here )</p>
+<p>also under-discussed (startups are getting smaller as people are expected to do more with AI, and performance will be measured more objectively with KPIs in the same way that interviews will be more about you proving what you can do rather than what you say you can do)</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
@@ -195,56 +297,129 @@
       <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-d90</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-d90</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-d90">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This week&apos;s newsletter covers the intersection of power dynamics in leadership, major AI and hardware funding rounds, and significant developments in AI deployment and regulation. The issue highlights promising startups while exploring whether success requires being ruthless and what happens when AI becomes increasingly autonomous in economic transactions.</p>
-<p>**Key Points**</p>
-<p>- **Power and behavior research**: Stanford studies show that power increases focus on rewards while reducing inhibitions; even temporary power caused people to draw backward E&apos;s on their foreheads at substantially higher rates, suggesting power changes behavior rather than selecting for jerks.</p>
-<p>- **Major funding rounds**: Fractile raised $720 million Series C at $7 billion valuation for AI chip efficiency; Tendrils Compute raised $30 million seed for parallel processor architecture; Onodrim Industries raised $300 million Series A at $1.3 billion valuation for aerospace/defense modernization.</p>
-<p>- **Wealth concentration and AI economics**: Fed Governor Michael Barr noted the top 1% owns ~33% of American wealth ($60 trillion), worker income share dropped from 60-65% to 52.8% of national income, and AI benefits are unlikely to be evenly distributed despite broader economic gains.</p>
-<p>- **ChatGPT wallet and agent autonomy**: OpenAI launched autonomous purchasing for ChatGPT Pro subscribers with security checks, while United Airlines is blocking AI agents over security and regulatory concerns—creating friction in the agent economy.</p>
-<p>- **Anthropic IPO roadshow**: Anthropic launched its IPO roadshow at $70–$78 per share with proposed ticker ANT and 825 million shares, marking a major milestone for the AI safety company.</p>
-<p>- **FAA network outage**: A nationwide US flight ground stop (first since 2003) lasted 90 minutes on Friday due to excessive network traffic; the FAA is investigating but found no cyberattack indication.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- **&quot;Power and Behavioral Inhibition&quot; (Stanford, Gruenfeld et al.)**: Power correlates with greater attention to rewards and fewer inhibitions, functioning like amplifying selfish desires while muting consequences.</p>
-<p>- **&quot;Gamers Who Troll Women Are Literally Losers&quot; (WIRED, 2015)**: Research on Halo players found that lower-skilled male gamers were significantly more hostile toward women players than higher-skilled players.</p>
-<p>- **Fed Governor Michael Barr&apos;s Yale speech on AI ownership and wealth distribution**: Analysis of how AI&apos;s economic benefits will concentrate among capital owners rather than workers, given historical trends where ownership determines wealth accumulation.</p>
-<p>- **Ethan Mollick&apos;s Claude AI testing (business, research, worldbuilding)**: Testing Claude across entrepreneurship, research, and creative tasks demonstrated that human judgment remains essential for validating and implementing AI outputs.</p>
-<p>**Takeaways**</p>
-<p>- **Power requires intentional grounding**: As founders and leaders gain influence, they should actively seek feedback and maintain perspective, since power itself naturally erodes inhibition regardless of character. Building accountability structures early is critical.</p>
-<p>- **Ownership matters for AI wealth distribution**: Track regulatory and corporate developments around AI agent autonomy and data licensing, as who owns AI-generated value will determine whether AI benefits concentrate or distribute broadly.</p>
-<p>- **AI agent friction points are emerging**: The tension between companies enabling (ChatGPT) versus blocking (United) autonomous agents signals an upcoming regulatory and consumer preference battle—watch for this to influence which platforms/companies gain traction.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-d90">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>do you need to be an a**hole to be successful?</p>
+<p>with all the jensen huang chatter from last week, it reminded me of some of my favorite research i read about in grad school about power. there are tons of iconic business leaders that are known to be… let’s just say… less than friendly? (hah) and it’s always made me curious whether you need to be a jerk to succeed, or whether power itself causes one to become a jerk</p>
+<p>interesting research highlights:</p>
+<p>research from Stanford’s Deborah Gruenfeld and others links power with greater attention to rewards and fewer inhibitions. think of it like turning up the volume on “what do i want?” while turning down “what could happen if i do this?”. that freedom can help you pursue an ambitious idea, but it can also make it easier to act on an impulse you would’ve questioned before.</p>
+<p>in an experiment where people even got temporary power, there was visible change in behavior . two groups (one who was made to feel high power, and the other made to feel low power) were asked to draw an E on their foreheads, and the former drew backwards E’s (i.e. E’s facing themselves, vs other people) at a substantially higher rate than the latter.</p>
+<p>so no, i don’t think you have to be a jerk to succeed. 🙃 but staying grounded as you become more successful deserves some intentional effort too (especially as you have more and more people around you less likely to tell you you’re being unreasonable).</p>
+<p>—</p>
+<p>also, a quick thank you to everyone who’s signed up for shortlist &lt;3 if you’re thinking about your next move, we’re building it to help you find promising startups and hear when relevant roles open up. join the waitlist here .</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies:</p>
+<p>Fractile : Designs chips to run AI models faster and more efficiently. Raised a $720 million Series C at a reported $7 billion valuation, co-led by Thrive Capital and Founders Fund</p>
+<p>Job openings can be found here</p>
+<p>Tendrils Compute : Builds a CPU architecture and programming language that let thousands of processor cores work in parallel. Raised a $30 million seed round led by Benchmark</p>
+<p>Job openings can be found here</p>
+<p>Onodrim Industries : Buys and modernizes aerospace, defense and industrial manufacturers. Raised a $300 million Series A at a $1.3 billion valuation led by Lux Capital</p>
+<p>Job openings can be found here</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Nominal (hardware test-data platform) 🧪 → $240M Series C (Job openings here )</p>
+<p>Rox (AI sales agents) 📈 → $100M Series B (Job openings here )</p>
+<p>SE3 (navigation without GPS) 🧭 → $30M Series A (Job openings here )</p>
+<p>Nidus (robotic factory assembly) 🦾 → $30M Pre-seed + Seed (Job openings here )</p>
+<p>Dreeze (cloud application recovery) ☁️ → $33M Seed (Job openings here )</p>
+<p>Imprint (co-branded credit cards) 💳 → $130M Financing (Job openings here )</p>
+<p>Coframe (AI website &amp; ad optimization) 🎨 → $25M Series A (Job openings here )</p>
+<p>Alta (blockchain for banks) 🔗 → $47.5M Series A (Job openings here )</p>
+<p>Charta Health (AI medical-billing reviews) 🩺 → $55M Series B (Job openings here )</p>
+<p>Bay (enterprise AI-agent security) 🛡️ → $50M Seed + Series A (Job openings here )</p>
+<p>Index Industries (housing-price index) 🏠 → $50M Seed (Job openings here )</p>
+<p>Blackletter (AI-powered fixed-fee law firm) ⚖️ → $6M Seed (Job openings here )</p>
+<p>🤓 Best things to read instead of doomscrolling</p>
+<p>All the best things I’ve read this week</p>
+<p>I was recently reminded me of this research from 2015 talking about how lower-skilled male gamers are more hostile to women (summarized well by this WIRED article, aptly titled “Gamers Who Troll Women Are Literally Losers ”).</p>
+<p>In a new study, researchers found that male players who weren’t great at Halo tended to harass women more.</p>
+<p>If AI makes the economy richer, who gets the money? Fed governor Michael Barr gave an under-discussed speech at Yale last week on why ownership matters so much to wealth (sound familiar??) and why AI’s benefits won’t be evenly distributed. Some particularly interesting stats</p>
+<p>Top 1% own ~33% of American wealth (nearly $60 trillion). (Entry into the top 1% now requires ~$16.3 million in household net worth, vs $215K for the median household.)</p>
+<p>Historically, workers received around 60–65% of national income. Now, it’s ~52.8% (with the rest going to owners of capital instead).</p>
+<p>Limited evidence of widespread AI-driven job losses so far but he notes serious short-term labor disruptions (impact on young/new grad employment being a good example)</p>
+<p>What happens when you ask AI to start a business, conduct research, and build imaginary worlds? Ethan Mollick tested Claude across all three. The TLDR: his take is that human judgment is still very much necessary</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Jensen Huang resigned as Nvidia’s CEO … and is already reportedly discussing a comeback. 🙃 CFO Colette Kress is interim CEO. Reuters, citing the FT, reported Sunday that Huang was exploring a return after stepping down amid reports of affairs, including one involving a suspected Chinese spy. People are starting to show skepticism about whether the Chinese spy allegation is real.</p>
+<p>Anthropic launched its IPO roadshow (!!). The proposed offering: 825 million shares at $70–$78 each with proposed ticker ANT.</p>
+<p>ChatGPT is getting a wallet (similar to other personal AI agents whose role in shopping/buying is only increasing)… meanwhile companies (like United) are blocking AI agents .</p>
+<p>OpenAI announced a way for agents to make purchases using your card, initially through dots for US ChatGPT Pro subscribers. You still review and approve each purchase with a security check, and the agent gets a payment token rather than your actual card details.</p>
+<p>Meanwhile, United is restricting unauthorized AI agents (citing account security, unintended purchases, and regulatory requirements such as a human confirming they aren’t checking prohibited items).</p>
+<p>Considering how much I love using agents to buy things and how little I like navigating terrible UX (including United, sorry) this is a bummer 🫠. I have found in my own buying behavior I purchase more from companies that allow agents so I hope this changes (!)</p>
+<p>A network failure triggered a nationwide US flight ground stop on Friday (the first since 2003 which lasted 90 minutes, and the second since 9/11). Flights resumed that evening, with recovery continuing over the weekend. The FAA says excessive traffic destabilized its network and is still investigating the root cause (but there’s no indication of a cyberattack or that the new SMART system was responsible).</p>
+<p>AI concerns showed up at the ballot box. New polling published today found majorities in three of four surveyed battleground House districts considered AI important to their vote; the fourth was 46%. Useful follow-up to the voter-sentiment story. Caveat: four districts, commissioned by AI-safety nonprofit Future of Life Institute—not a national poll.</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>PSA if you’re a business owner (even if your company is now defunct), you can make hundreds of thousands of dollars (if not more - I have a couple of friends who were offered low millions) for licensing your company’s data.</p>
+<p>(in full transparency, i have a paid video series with micro1, my preferred data co, going live in the next couple of weeks including this video here - but this shoutout is not paid / genuinely something I want more founders to know about!)</p>
+<p>share this link to see if your company (or a friend’s!) is eligible</p>
+<p>“steph i want to start a company but i don’t have any good ideas”</p>
+<p>my forever response:</p>
+<p>my favorite headline from last week’s hot news (ty daily mail) :</p>
+<p>elevenlabs summit at lincoln center in nyc last week (re pic below: go aneri !).</p>
+<p>as an elevenlabs summit aside, i sat on ✨the most comfortable couch i’ve ever sat on✨ and after persistently asking muse, chatgpt, claude, and even trying to hunt down the event organizer to see where it’s from, chatgpt deep research mode finaaaally came through 💀</p>
+<p>sadly it’s from an event rental company that doesn’t sell them 😭 but honestly chatgpt’s sleuthing capabilities + then quick fire action contact them impressed me lol</p>
+<p>and if anyone has a china furniture manufacture that can make one of these for me, HMU</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>Five more prompts from Cat Labs that will help you build with AI</title>
       <link>https://catgptnewsletter.beehiiv.com/p/the-cat-labs-guide-to-turning-your-ideas-into-working-prototypes?utm_source=chatgpt.com).</link>
       <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/the-cat-labs-guide-to-turning-your-ideas-into-working-prototypes?utm_source=chatgpt.com).</guid>
       <author>CatGPT (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/the-cat-labs-guide-to-turning-your-ideas-into-working-prototypes?utm_source=chatgpt.com).">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>Once you have an MVP built with AI, the work isn&apos;t finished—you need to validate and refine it against your actual goals and real-world data. This issue provides five practical prompts and techniques to iteratively improve AI-assisted prototypes and ensure they align with your original vision.</p>
-<p>**Key Points**</p>
-<p>- **Ask AI to articulate your goal**: Have AI explain what it thinks your objective is, then audit the work against that stated goal to catch misalignment early before investing in dozens of micro-iterations.</p>
-<p>- **Test with real data, not cherry-picked samples**: Prototypes often look polished with curated placeholder data but break when populated with realistic, messy information from your actual API or dataset.</p>
-<p>- **Request source documentation from AI**: Before making business decisions based on AI outputs, ask it to pull up the underlying data so you can verify claims independently, as models can still hallucinate despite improvements.</p>
-<p>- **Provide existing brand assets as templates**: Giving AI a design system or brand template you&apos;ve already invested in communicates visual preferences and saves explanation time compared to building from scratch.</p>
-<p>- **Use AI to map end-to-end processes**: When you have a recurring workflow that feels inefficient, have AI help document the entire process so it can spot optimization opportunities you might miss while living in the system daily.</p>
-<p>**Studies &amp; Articles**</p>
-<p>None mentioned.</p>
-<p>**Takeaways**</p>
-<p>- When collaborating with AI on projects, regularly pause to validate that both you and the model share the same understanding of success criteria before continuing iteration.</p>
-<p>- Always stress-test prototypes with realistic data early—this reveals design flaws that invisible in mockups and prevents wasted engineering effort on solutions that don&apos;t work in practice.</p>
-<p>- Treat AI as a reasoning partner for systems thinking: use it to externalize complex workflows and processes you navigate daily, then use that clarity to identify improvements and automation opportunities.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/the-cat-labs-guide-to-turning-your-ideas-into-working-prototypes?utm_source=chatgpt.com).">📰 Open original</a></p><hr/><p>A few weeks ago, I shared[ the prompts we use at Cat Labs to turn ideas into working prototypes]( We talked about what to do when you have a messy idea you can’t quite explain yet and how working through it with AI can help you figure out which part is worth building first.</p>
+<p>For part two, I want to get into what happens once you have a MVP in front of you. There’s something so exciting about seeing a thing you imagined show up on your screen, and it’s also the first time you can try it for yourself and figure out whether you and the AI had the same vision in mind. Below are five ways to keep working on a project once you reach this phase.</p>
+<p>## **1. Keep coming back to your north star**</p>
+<p>It’s way too easy to get tens of messages deep into asking AI for miniscule changes before it occurs to you to check whether any of them are actually getting you closer to what you wanted. When that happens, my trick is to ask AI to explain what it thinks my goal is, then take another look at the work with that goal in mind. When I was[ editing an important email]( in a previous video I asked AI:</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>I used this for an email, but you can do it with pretty much anything you’re building. Say you’re working on a one-pager for a new website to get more people to buy your product. As you’re collaborating with AI on the spec, ask it a few questions to confirm it understands your goal is to increase conversions. Then ask it to audit the work you’ve been doing together to see whether it’s getting you closer to that goal.</p>
+<p>Even when AI gets the goal wrong, you’ve learned something. You might read its explanation and go, “Oh, okay, that is absolutely not what I meant.” and now you know what to clarify to ensure your next round of iteration is maximally productive.</p>
+<p>## **2. Plug real data into your prototype**</p>
+<p>A prototype can look AMAZING right up until you put real information in it. This is a canon event at tech companies where a designer hands a beautiful mockup to an engineer, who builds it exactly as designed, and then the whole thing looks different once it’s full of information nobody cherrypicked to fit the screen.</p>
+<p>When I was[ building my personal flight journal]( I gave Claude this prompt.</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>Once I had that information in a CSV, I attached the file in Bolt and asked it to update the prototype with my real flight data.</p>
+<p>As soon as you have a rough version of your idea, try it with the most realistic data you can get. Ideally, you can pull a few records from the API your app will use. If you don’t have access yet, show AI what you expect a real record to look like and ask it to generate samples that include the awkward cases.</p>
+<p>## **3. Ask AI to show you its source**</p>
+<p>Models have gotten so good that it’s tempting to hear a confident answer and assume it must be right. Yet even as they’ve gotten way better,[ they can still make things up]( If I’m about to make a business decision based on something AI tells me, I want to see the evidence for myself.</p>
+<p>When I was looking at ads for Physical Phones, I wanted to compare what we’d spent on Meta ads with our Shopify sales over the same period. In[ this walkthrough]( I asked AI to pull up both sets of numbers so I could see them side by side.</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>For me, using AI thoughtfully means being able to explain a decision in my own words and point to the evidence behind it. So before you get too far into building something or making a decision, ask AI to pull up the real data so you can see it for yourself.</p>
+<p>## **4. Give AI a design that already feels like your brand**</p>
+<p>If you’ve already made something that looks and feels like your brand, give it to AI! A design you’ve chosen communicates all the little preferences that would be annoying to explain from scratch.</p>
+<p>I’d worked with an amazingly talented designer on the Cat Labs brand guidelines, so when I needed posters for four different events, I already had a template that felt like us. For my[ Canva + Claude demo]( all I had to do was give Claude the template, the event details, and then ask:</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>## **5. Let AI do the heavy-lifting in getting from problem to solution**</p>
+<p>Sometimes all you know is that there’s a thing you do every week that’s kind of a pain. That’s certainly how I felt when it came to making up the customer support process for Physical Phones as a first-time e-commerce brand owner. Eventually, I decided to have a chat with AI and[ document the customer support journey for Physical Phones]( end to end.</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>I used that description to make a flowchart in Miro. Once you can see the whole process, you can ask AI what it could build or connect to make the work easier. We all have so much going on that it’s hard to hold every step in your head and still spot ways to improve it. For me, getting it all down gives AI enough context to look at a system I’ve lived in for a while and suggest changes I might never have thought to make.</p>
+<p>That’s it for this round of prompts! If you try one, let me know what you’re building and how it goes. Next time we’ll go even deeper into the building process (and perhaps we’ll hear directly from Cat Labs team members about which prompts are working best for them for their yet-to-be-announced projects 👀).</p>
+<p>———————————————————————————</p>
+<p>_Sponsored_</p>
+<p>**Presented by Mercury**</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>Last week we threw a Princess Diaries-inspired paint party with [Mercury]( and it was truly a dream come true.</p>
+<p>When we first moved into Cat Labs, one of my VERY first thoughts (inspired by the brick walls in the space) was that we needed to recreate that scene from _The Princess Diaries_ where they throw darts at balloons filled with paint. And this week, we finally made it happen!!</p>
+<p>We teamed up with [Mercury]( a financial technology platform that helps startups manage their banking, payments, and finances, to bring together founders from all kinds of industries and stages of building for a night that was a little different from your typical networking event.</p>
+<p>Everyone suited up in white jumpsuits, threw darts at paint-filled balloons, and got creative at our upstairs art stations, where we painted canvases, decorated aprons, and made stamps. It was chaotic in the BEST way.</p>
+<p>My favorite part was seeing all these founders get to know each other, swap stories about what they’re building, and share ideas while doing something fun together. One person even brought their product to show everyone!</p>
+<p>A huge thank you to Mercury for helping us create a space for founders to connect, get creative, and have a little fun away from their laptops. 💙</p>
+<p>———————————————————————————</p>
+<p>———</p>
+<p>You are reading a plain text version of this post. For the best experience, copy and paste this link in your browser to view the post online:</p>]]></description>
     </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
@@ -252,29 +427,61 @@
       <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-6c2</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-6c2</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-6c2">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This newsletter highlights the week&apos;s most significant developments in tech startups, venture funding, and AI adoption, while cautioning readers about hidden motives in online content consumption. The overarching message is to stay critically engaged with tech news while recognizing that despite massive AI investment and hype, real-world adoption remains limited.</p>
-<p>**Key Points**</p>
-<p>- Northwood raised $375 million Series C at $2 billion valuation for satellite-to-Earth antenna infrastructure, co-led by Andreessen Horowitz and DFJ Growth.</p>
-<p>- Voters opposed data-center development in 40 of 41 local ballot measures (97%), with exit polls showing 56% cited data centers as a major or crucial voting factor.</p>
-<p>- OpenAI closed an initial $11 billion fundraising round at $1.25 trillion valuation, below the originally sought $1.5 trillion, signaling more cautious investor sentiment.</p>
-<p>- AI agents booked only 4 Uber rides out of 320 million total rides during Halloween week, despite widespread industry pitching of autonomous shopping and transaction assistants.</p>
-<p>- Sequoia Capital is closing its London office, shutting down its Scouts program and Arc accelerator, consolidating early-stage and growth teams in the Bay Area.</p>
-<p>- Canva is laying off 22% of staff (1,271 people) but offering generous severance including six months&apos; salary, removal of vesting cliffs for new hires, and up to $10,000 grants for departing employees&apos; projects.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- &quot;The Making of Anthropic&apos;s CEO&quot; (New York Times) — Profile of Dario Amodei ahead of Anthropic&apos;s IPO, featuring 200+ pages of notes he kept on Sam Altman and Greg Brockman during his OpenAI tenure.</p>
-<p>- &quot;The Most Lucrative Skill Has Always Been Capturing Attention&quot; — Article examining why creators and content will continue increasing in value, with practical guidance on starting content creation.</p>
-<p>- NBC 2026 Exit Polls — Data showing 56% of voters cited data centers as a major or crucial factor in their voting decisions.</p>
-<p>**Takeaways**</p>
-<p>- Be aware that online content has hidden motives and undisclosed paid messages; paid brand deals are not regulated like political content, so critical consumption and independent research are essential.</p>
-<p>- Despite AI agent hype, real-world adoption remains negligible (4 Uber rides), suggesting a significant gap between venture capital enthusiasm and consumer readiness.</p>
-<p>- Monitor venture capital trends through firms like Sequoia; their shift toward Bay Area concentration and consolidation of investment stages likely signals broader industry restructuring ahead.</p>
-<p>**Relevance Score**</p>
-<p>7</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-6c2">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>a reminder that the internet is not real and there are constant hidden motives for the content you consume passively / innocently 🫠 (and no, political messages - which i’d argue are even more dangerous - are not regulated like brand deals, so paid-for messages like in this offer happen all the time and as a consumer you’d never know)</p>
+<p>stay safe out there 🫠 do your own research, read books, and pay extra attention to people you trust</p>
+<p>—</p>
+<p>still sending out more emails re shortlist testing with new users + talking to many of you in the past couple weeks has been so so fun. rolling invites still being sent for tech/startup job seekers who are interested in giving us feedback + early access of shortlist! &lt;3 sign up here</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies:</p>
+<p>Northwood : Builds the antennas and shared ground network that connect satellites to Earth. Raised a $375 million Series C at a reported $2 billion valuation co-led by Andreessen Horowitz and DFJ Growth</p>
+<p>Job openings can be found here</p>
+<p>Tutor Intelligence : Builds and deploys robot workers that move and handle goods in factories and warehouses, learning from real work with human assistance. Raised a $75 million Series B led by Andreessen Horowitz</p>
+<p>Job openings can be found here</p>
+<p>fal : Runs image, video, and audio AI models for developers and companies building generative-media products. Raised a $1.3 billion Series F at a reported $16 billion valuation led by Bessemer Venture Partners</p>
+<p>Job openings can be found here</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Traversal (AI software-outage investigation) 🔍 → $120M Series B (Job openings here )</p>
+<p>Applied Compute (custom AI for businesses) 🧠 → $350M Financing (Job openings here )</p>
+<p>Hypersonica (hypersonic defense systems) 🚀 → €100M Series B (Job openings here )</p>
+<p>Alethio Therapeutics (blood-cancer treatments) 🧬 → $90M Series A (No job openings but stay tuned !)</p>
+<p>Harbinger (electric &amp; hybrid vehicles) ⚡ → $240M Series D (Job openings here )</p>
+<p>SYNCERE (home robots &amp; robotic lamps) 💡 → $11M Pre-seed (Job openings here )</p>
+<p>Humble Robotics (autonomous electric freight) 🚛 → $51M Series A (Job openings here )</p>
+<p>Zipline (autonomous drone delivery) 📦 → $1.5B Financing (Job openings here )</p>
+<p>🤓 Best things to read instead of doomscrolling</p>
+<p>All the best things I’ve read this week</p>
+<p>2026 exit polls - 56% said data centers were a major or crucial factor in their vote 🤯</p>
+<p>the making of anthropic’s CEO (nytimes) - a thorough profile of dario amodei (that admittedly i haven’t fully finished yet) ahead of anthropic’s IPO featuring 200+ pages of notes he kept on Sam Altman/Greg Brockman during his time at OpenAI (among many other things)</p>
+<p>“the most lucrative skill has always been capturing attention” (on why creators/content will only increase in value; and practical how-to’s on how to get started with content of your own)</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Data centers had a major impact on last week’s elections. Voters favored limiting data-center development in 40 of 41 local ballot measures tracked by Ballotpedia News (!!). See above for NBC exit polls that show its influence in voting as well.</p>
+<p>Jensen Huang admitted to an affair and Nvidia is investigating whether he was targeted by foreign intelligence. 🫠 He apologized publicly after reporting linked him to a business executive allegedly gathering information for Beijing</p>
+<p>his apology:</p>
+<p>this article from Oct 2025 (and this tweet, lol Sam) are making the rounds again</p>
+<p>Nvidia’s board announced an independent investigation , while saying it has no reason to believe company secrets or national security were compromised</p>
+<p>Even OpenAI is reportedly having to temper its fundraising expectations. Reuters reported that it closed an initial $11 billion at a $1.25 trillion valuation, below the $1.5 trillion valuation investors said it originally sought. The fundraising target was up to $30 billion and $11 billion is the amount raised so far (so not necessarily the final total) but a sign of the (more cautious) times (but don’t get me wrong - still an absurd amount of money)</p>
+<p>AI agents booked… four Uber rides 🙃. During Halloween week, Uber handled roughly 320 million rides and delivery orders, management said. AI agents accounted for four rides and approximately 500 Uber Eats orders 💀 Everyone is pitching assistants that shop and transact for us, but actual adoption still has some catching up to do</p>
+<p>Claude has a new Personal Fianance feature that connects to your accounts and tells you where your money went (!) . It’s rolling out in beta to US Pro, Max, and Ultra subscribers. (as someone who uses ChatGPT/Claude + Origin and a bunch of other money tools, I haven’t yet tried it but am excited about this!</p>
+<p>I’ve posted about tools like this before and always get asked a ton about privacy - of course do your own research depending on what your personal data/comfort level is, but Claude doesn’t use the data from this feature to train models. ChatGPT’s policy isn’t as black/white, but you can change it using “Data Controls”</p>
+<p>Sequoia is closing its London office and shutting down its Scouts program and Arc accelerator. The VC firm is combining its early-stage and growth teams and concentrating operations in the Bay Area, even as it announced roughly $10 billion in new funds. (Interesting signal, and likely a sign of what other VCs will do because VCs are all sheep and follow trends from each other 🤪 and Sequoia is a leader to watch. But as all things, trends (around stages, locations, focused vs broad investing) are temporary and we’ve seen this story before)</p>
+<p>Canva is restructuring &amp; laying off 22% (1271 people) of staff. People are complimenting the generous terms of departure, especially as it pertains to equity (Canva is removing the one-year vesting cliff requirement for new hires). Departing employees will receive at least six months’ salary, including statutory entitlements. And eligible departing employees can seek US$10,000 grants for business or community projects, with Canva taking no ownership.</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>lol. the second-hand rage i felt:</p>
+<p>buysiders club turned 1 (!) and i got to join their celebration dinner last week</p>
+<p>(sit down dinners and/or activities have been my favorite kind of events these days, and i loved how there was a mix-up between appetizers + main course to get a chance to meet more people)</p>
+<p>finished listening to strangers by belle burden last week and now know why everyone’s been talking about it 🤯</p>
+<p>my (not so) new favorite obsession: affogatos 🤤 the one from Roman’s (below) - excellent. nyc fellow coffee &lt;3ers, send me recs!!</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>This is how I REALLY feel about AI assistants like Meta&apos;s Muse, OpenAI&apos;s
@@ -282,27 +489,28 @@
       <link>https://catgptnewsletter.beehiiv.com/p/this-is-how-i-really-feel-about-ai-assistants-like-meta-s-muse-openai-s-dots-and-claude-duet</link>
       <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/this-is-how-i-really-feel-about-ai-assistants-like-meta-s-muse-openai-s-dots-and-claude-duet</guid>
       <author>CatGPT (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/this-is-how-i-really-feel-about-ai-assistants-like-meta-s-muse-openai-s-dots-and-claude-duet">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>AI assistants like Meta&apos;s Muse and Claude Duet are valuable productivity tools, but their real potential lies beyond work—in handling the logistics and coordination of personal life. The key is identifying concrete, specific tasks to delegate rather than abstract goals, so that AI can free up mental energy for decisions and relationships that truly matter.</p>
-<p>**Key Points**</p>
-<p>- The author initially struggled to conceptualize how AI agents could help outside of work contexts, where tasks are less concrete than work deadlines and research projects.</p>
-<p>- Pranav Dixit used an AI assistant (Instinct) to book a cabin, arrange dinner, and coordinate routine appointments for his birthday.</p>
-<p>- Claire Vo is using Meta&apos;s Muse to create a printable family newsletter with schedules and reminders.</p>
-<p>- The author&apos;s approach shifted to asking &quot;what&apos;s taking the effort?&quot; when catching themselves thinking &quot;I need to figure that out,&quot; making abstract goals concrete enough to delegate.</p>
-<p>- Personal AI agents work best when grounded in the user&apos;s own taste, relationships, and values, which give the agent purpose and direction.</p>
-<p>- The goal is to use AI agents to reduce the author&apos;s own &quot;always-on&quot; state, creating more time for things they actually want to do.</p>
-<p>**Studies &amp; Articles**</p>
-<p>None mentioned.</p>
-<p>**Takeaways**</p>
-<p>- When considering AI agent use in personal life, translate vague goals (&quot;feel less overwhelmed&quot;) into specific, concrete tasks (research options, compare against preferences, identify next steps).</p>
-<p>- AI agents are most effective when trained on your personal values and priorities, acting as extensions of your decision-making rather than replacements for it.</p>
-<p>- The real win from personal AI assistants isn&apos;t doing everything for you—it&apos;s redirecting your energy toward the relationships and decisions that matter most.</p>
-<p>**Relevance Score**</p>
-<p>7</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/this-is-how-i-really-feel-about-ai-assistants-like-meta-s-muse-openai-s-dots-and-claude-duet">📰 Open original</a></p><hr/><p>AI has been an INCREDIBLE asset in helping me run my business more efficiently and build things I couldn’t have made on my own. I’m the first to say that learning to use it can be a game changer for advancing your career or becoming a founder. And yet! I’m also the person reminding you to leave your phone at home when you go buy groceries and hosting no-phones parties so humans can actually hang out without tech killing the vibe.</p>
+<p>I want tools like AI to help me get things done so I have more room to go touch grass. But honestly? The first time I tried to brainstorm things a personal agent could help me with outside of work, my mind went completely blank</p>
+<p>At work, I can think of a million things to hand off. There’s research I need or a project with a deadline. Outside work, it’s a little less concrete. I want to see my friends more! I want to feel less overwhelmed! What exactly am I supposed to type into a chat box for that?</p>
+<p>But if AI can make such a difference in how I work, surely it could help with the rest of my life.</p>
+<p>I’ve been inspired by people finding ways to hand off logistics that take up so much of our time.[ Pranav Dixit used Instinct]( to book a cabin and dinner for his birthday and coordinate routine appointments. [Claire Vo is using Muse]( to create a printable family newsletter with schedules and reminders.</p>
+<p>Examples like these help me a lot with conceptualizing the room for agents in my life. Our personal lives are FULL of research and coordination, even if we don’t think of them as assignments. Now when I catch myself thinking “I need to figure that out,” I’m trying to get specific about what’s taking the effort. Could an assistant collect the information, compare options against what matters to me, or help me figure out the next step? That gives me something concrete to hand off. Most importantly it is my taste, my relationships, and knowing what matters to me that gives the agent a purpose in the first place. I am optimistic these tools will leave me more energy for the decisions I care about, and more time to enjoy the things I’ve planned.</p>
+<p>If an always-on assistant helps me be a little less always-on myself, that would be a pretty big win in my book.</p>
+<p>———————————————————————————</p>
+<p>_Sponsored_</p>
+<p>**Presented by Hyperagent**</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>Hyperagent lets you build a team of AI agents with different roles that work together to actually get stuff done. They research, plan, draft, and execute tasks while passing off context to one another. That means less time playing middleman and more time shaping the work into something you’re excited to put out into the world.</p>
+<p>Last week, we teamed up with Hyperagent for a builder night at Cat Labs. Every attendee got $500 in Hyperagent credits, and the Hyperagent team and I went laptop to laptop helping people bring their ideas to life. Between pizza, tiny LEGO agents, and hands-on building, agents started feeling a lot less mysterious. We can’t wait to see where everyone takes their projects next.</p>
+<p>If you want to start building your own AI team,[ get started with Hyperagent today.](</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>———————————————————————————</p>
+<p>———</p>
+<p>You are reading a plain text version of this post. For the best experience, copy and paste this link in your browser to view the post online:</p>]]></description>
     </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
@@ -310,32 +518,88 @@
       <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-684</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-684</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-684">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This issue explores the rapid growth and funding landscape of AI-driven startups while examining emerging research on how AI tools actually impact human decision-making, learning, and workplace dynamics. The overall message is nuanced: while AI is transforming industries and narrowing productivity gaps, its adoption comes with hidden costs like reduced persistence and influence on human judgment that warrant careful consideration.</p>
-<p>**Key Points**</p>
-<p>- Eight major startups raised significant funding this week, including Serval ($150M Series C at $3B valuation for AI workplace automation) and Re:Build Manufacturing ($2.1B in financing for US industrial production).</p>
-<p>- Google Cloud revenue doubled but faces an Innovator&apos;s Dilemma: AI-powered search generates less advertising revenue than traditional search, forcing Google to build a less profitable future.</p>
-<p>- AI&apos;s financial benefits remain concentrated in Big Tech; Apollo&apos;s analysis found revenue per worker and profit margins rising only for the &quot;Magnificent Seven&quot; while flat for other S&amp;P 500 companies.</p>
-<p>- Research shows AI assistance made people 60% more likely to switch their judgment when AI disagreed with their initial position, with 77% repeating AI arguments without crediting the source.</p>
-<p>- AI-assisted study participants performed significantly worse after AI was removed (57% vs 73% problem-solving rate), though those using AI for hints rather than direct answers showed no impairment.</p>
-<p>- Generative AI closed roughly 75% of the education-based productivity gap, but the gap partially returned when AI was removed, suggesting gains may not be fully internalized.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- &quot;Who&apos;s Aligned to Whom? How AI Agents Shape Experts&apos; Research Judgment Calls&quot; (Herdağdelen, Joren, Tamkin): Expert oversight of AI doesn&apos;t guarantee independent judgment; professional analysts switched positions 60% of the time when AI disagreed with them.</p>
-<p>- &quot;AI Assistance Reduces Persistence and Hurts Independent Performance&quot; (Liu et al.): Just 10 minutes of AI help reduced problem-solving ability after AI removal from 73% to 57%, with effects concentrated among those using AI for direct answers rather than hints.</p>
-<p>- &quot;Interaction with AI companions and psychological well-being&quot; (Zhang et al.): Greater disclosure of sensitive personal information to AI companions was associated with lower well-being, especially among users with smaller offline social networks.</p>
-<p>- &quot;Does Generative AI Narrow Education-Based Productivity Gaps?&quot; (Cruces et al.): AI improved performance for all education levels but disproportionately helped lower-education participants, narrowing the gap from 0.548 to 0.139 standard deviations.</p>
-<p>- &quot;Want Employees to Embrace AI? Stop Selling It as a Productivity Tool&quot; (Karunakaran, Raveendhran, Kim; Stanford HAI): Law firm paralegals using AI framed as a creativity tool used it 58% more and experimented 70% more than those told it was for productivity.</p>
-<p>- &quot;How Does AI Change Labor Demand?&quot; (Chandar, Klein Teeselink): AI-adopting companies across 41 countries increased senior employment by 6.7% while reducing junior workforce share by 1.9 percentage points.</p>
-<p>**Takeaways**</p>
-<p>- Be intentional about how AI is positioned and used: framing matters significantly for adoption rates and learning outcomes; using AI for hints rather than direct answers preserves independent problem-solving ability.</p>
-<p>- Monitor the growing senior-skew in AI-adopting companies—this labor market shift could reduce junior talent development and create a bottleneck in the future workforce pipeline.</p>
-<p>- The financial case for AI remains unproven outside Big Tech; companies considering major AI investments should demand evidence of positive unit economics and sustainable revenue gains, not just adoption metrics.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-684">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>happy daylight savings to all who (are forced to) celebrate and also had a scheduling hiccup with an international team this morning 😵💫😬</p>
+<p>still testing shortlist with new users + talking to many of you in the past couple weeks has been such a joy! we’re continuing to send out rolling invites for tech/startup job seekers who are interested in giving us feedback + early access of shortlist! &lt;3 sign up here</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies:</p>
+<p>Serval : Builds AI agents that automate workplace processes, starting with IT requests, employee access, and software management. Raised a $150 million Series C at a $3 billion valuation led by Sequoia Capital</p>
+<p>Job openings can be found here</p>
+<p>Machenta : Builds robot-learning technology intended to teach robots new physical tasks from a single demonstration. Raised a $40 million seed round co-led by Union Square Ventures and Creandum</p>
+<p>Job openings can be found here</p>
+<p>Re:Build Manufacturing : Builds and operates US manufacturing businesses that design and produce industrial products and components. Raised $2.1 billion in financing co-led by General Catalyst and JPMorganChase’s Strategic Investment Group</p>
+<p>Job openings can be found here</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Bedrock Robotics (autonomous construction) 🚜 → $600M Series C (Job openings here )</p>
+<p>Upwind (cloud &amp; AI security) 🛡️ → $400M Series C (Job openings here )</p>
+<p>Broccoli (AI for home services) 📞 → $52M Series A + B (Job openings here )</p>
+<p>Collective (solo business finances) 💰 → $40M B + $60M Facility (Job openings here )</p>
+<p>Infisical (secrets &amp; credentials security) 🔐 → $40M Series B (Job openings here )</p>
+<p>Paradev (AI coding-agent workspace) 💻 → $11.5M Seed (Job openings here )</p>
+<p>Star Therapeutics (drug development) 🧬 → $200M Financing (No job openings but stay tuned !)</p>
+<p>Fragment (procurement automation) 📦 → $56M Seed + Series A (Job openings here )</p>
+<p>🤓 Best things to read instead of doomscrolling</p>
+<p>This week featuring a bunch of AI research papers I’ve come across lately that I find interesting!:</p>
+<p>Who’s Aligned to Whom? How AI Agents Shape Experts’ Research Judgment Calls by Amaç Herdağdelen, Hailey Joren &amp; Alex Tamkin</p>
+<p>Key takeaway: Having an expert oversee AI doesn’t guarantee independent judgment (!!) and people may not even realize the influence AI has</p>
+<p>In an experiment with 50 professional analysts, researchers secretly assigned the AI a position on questions with multiple defensible answers</p>
+<p>When analysts had already expressed a preference, they switched 60% of the time when AI disagreed (compare that to 6% when it agreed)</p>
+<p>77% repeated the AI’s arguments in their explanations afterward; only 15% mentioned the AI 🫠</p>
+<p>AI Assistance Reduces Persistence and Hurts Independent Performance by Grace Liu et al.</p>
+<p>Key takeaway: this is an argument for ~friction-maxxing~ because how you use AI matters (to get an assignment done vs to learn the material)! Just ~10 minutes of AI help made people more likely to give up once it disappeared</p>
+<p>Three randomized experiments involving 1,222 participants tested fraction arithmetic and reading comprehension</p>
+<p>In the first experiment, after AI was removed, the AI-assisted group solved 57% of problems versus 73% for the group that practiced without it. They skipped 20% versus 11%.</p>
+<p>The downside was concentrated among people using AI for direct answers. Those using it for hints or clarification showed no significant impairment.</p>
+<p>Interaction with AI companions and psychological well-being by Yutong Zhang et al.</p>
+<p>Key takeaway: opening up to an AI companion wasn’t associated with the same benefits as opening up to a person</p>
+<p>Researchers surveyed 1,131 Character.AI users, including 244 who shared their chat transcripts</p>
+<p>Greater disclosure of sensitive personal information was associated with lower well-being. Intense companionship use was especially concerning among people with smaller offline social networks</p>
+<p>This was observational (and as we all know there’s a difference between causation/correlation 🙃 but still interesting nonetheless)</p>
+<p>Does Generative AI Narrow Education-Based Productivity Gaps? Evidence from a Randomized Experiment by Guillermo Cruces et al.</p>
+<p>Key takeaway: AI closed roughly 75% of the performance gap between people with different education levels</p>
+<p>In an experiment with 1,174 adults completing business problem-solving tasks, AI improved everyone’s performance—but helped participants with less education substantially more.</p>
+<p>The gap fell from 0.548 to 0.139 standard deviations with AI.</p>
+<p>A sizable gap returned when AI was removed, but lower-education participants retained some of their gains</p>
+<p>Want Employees to Embrace AI? Stop Selling It as a Productivity Tool — Stanford HAI’s write-up of research by Arvind Karunakaran, Roshni Raveendhran &amp; Tami Kim</p>
+<p>Key takeaway: how you talk about an AI tool matters in its adoption (!!). Positioning an AI tool as a productivity tool vs a creativity tool makes a huge difference in adoption / satisfaction</p>
+<p>Researchers followed two comparable law-firm divisions for nearly two years. One emphasized faster drafting; the other emphasized more interesting work (backed by training, mentorship, and time to experiment).</p>
+<p>Paralegals in the second division used AI 58% more and experimented 70% more, expanding into legal research and case analysis.</p>
+<p>And that group (despite using AI more) actually handled fewer cases because the more complex work took longer</p>
+<p>How Does AI Change Labor Demand? Evidence from 41 Countries by Bharat Chandar &amp; Bouke Klein Teeselink</p>
+<p>Key takeaway: AI-adopting companies are becoming more senior-heavy (and therefore hiring less junior people)</p>
+<p>Researchers analyzed 1.25 billion job postings and 154 million employment records across 41 countries</p>
+<p>Compared with non-adopters, adopting firms’ affiliates saw 6.7% higher senior employment and a 1.9-percentage-point lower junior share of their workforce</p>
+<p>Overall employment was an estimated 3.3% higher (though that finding was only marginally statistically significant)</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Google’s AI business is growing but they’re in an Innovator’s Dilemma 🫠 Alphabet’s revenue rose 25% to $127.6B, and Google Cloud revenue more than doubled. But Google also acknowledged that AI Mode makes less money from advertising than traditional Search - therefore contributing to slower Search revenue growth. The dilemma: Google needs to build the future of search, even if that future makes each search less lucrative (yikes)</p>
+<p>(Innovator’s Dilemma is an excellent, and likely increasingly relevant (lol), read btw)</p>
+<p>Is AI actually making companies more money? Apollo’s chief economist says the payoff is still concentrated in Big Tech. In an October 24 analysis that circulated last week, Torsten Slok compared the “Magnificent Seven” (Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia and Tesla) with the other 493 companies in the S&amp;P 500. Revenue per worker and profit margins were rising for the seven, while remaining broadly flat for the rest. His argument: the real test is whether the companies buying AI can make more money too (which for right now, doesn’t seem to be showing up in the financials)</p>
+<p>Apple finally made a touchscreen MacBook Pro (!!). although tbh I ended up buying a new Macbook Pro and after reading reviews I didn’t think it was worth the extra $$$ (albeit still cool). Availability starts November 6</p>
+<p>Spotify reportedly wants to charge $4–$5 extra a month for AI remixes (and pay the original artists). The tool could launch in early 2027, although pricing and timing aren’t final. Under Spotify’s licensing agreement with Believe , participation is voluntary and remix streams generate royalties for participating artists and rights holders. This is the part of AI music worth watching: who gives permission and who gets paid (and how much)??</p>
+<p>Big Tech’s earnings gave Wall Street an expensive case of AI anxiety . Alphabet fell more than 12% on Thursday, while Amazon dropped more than 6% in after-hours trading after reporting earnings. Both are growing their cloud businesses, but enormous infrastructure spending is eating into cash flow. Microsoft held roughly flat Thursday after reporting $18.6B in positive free cash flow.</p>
+<p>The distinction: investors increasingly want proof that AI growth can pay for the next round of AI spending (demand and positive unit economics are different 🤪 and investors increasingly want proof of the latter)</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>i wrote a letter to elizabeth holmes and she actually responded!! (i asked her 3 questions - she notably answered only 2 and ignored my last one, about why Nathan Fielder for the documentary 🤭).</p>
+<p>interesting analysis from @deedydas on Twitter about signals that make a founder more or less likely to raise money from a top VC</p>
+<p>most surprising: 25-29 age as a positive while 40-49 as a negative (! this is an anecdotal stereotype, but the ‘research’ says that older more experienced folks are more successful overall), educated in China as a negative signal (but IIT as a positive signal)</p>
+<p>least surprising: MBA as a negative signal (lol, the truth), being from a top lab or startup or FAANG (duh)</p>
+<p>a lot of astronomical fundings confuse me but this rumored one by instinct is maybe the most confusing of all…??</p>
+<p>1) there is so. much. competition. all from bigger well-capitalized players (OpenAI, Anthropic) and/or from companies with massive distribution (Meta)</p>
+<p>and before you say ‘steph steph but what about an acquisition??”</p>
+<p>$30B. is. huge. Snap is worth $10B. WhatsApp was acquired for $19B. Who will acquire Instinct for $30B??</p>
+<p>no hate (I am an Instinct user, although a slower one now with Muse admittedly!) but I am genuinely confused what the investor rationale is behind this one</p>
+<p>red hook tavern’s burger is my favorite in all of NYC 🤤 just look at that excellent presentation (and with a mexican full-sugar-none-of-this-diet-BS-nonsense coke?? heaven)</p>
+<p>and fyi for people who wanna go: we got there at 11:40ish (before a noon open) this past saturday and JUST made it to get seated in the first wave</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
@@ -343,81 +607,143 @@
       <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-869</link>
       <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-869</guid>
       <author>Steph The Founder (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-869">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>This week&apos;s newsletter highlights major funding rounds across AI and deep-tech startups, alongside key developments from AI labs entering new markets. The overarching message is that AI infrastructure and application companies continue attracting massive capital while established tech players race to launch personal AI assistants.</p>
-<p>**Key Points**</p>
-<p>- **Town** raised $108 million Series B at $1 billion valuation for AI assistants that integrate across email, calendars, documents, Slack, and CRM systems.</p>
-<p>- **Arda Industries** raised $160 million Series A at $1.5 billion valuation to automate manufacturing assembly line design from product specifications.</p>
-<p>- **Anthropic&apos;s S-1 filing** reveals they maintain 93% of raised capital in cash, achieved GAAP operating profit positivity, and demonstrate 900% customer retention—despite large infrastructure spending.</p>
-<p>- **Claude&apos;s Duet** personal AI assistant launched as a waitlisted research preview, proactively surfacing priorities across connected services for Pro and Max subscribers.</p>
-<p>- **Anthropic committed 5% of equity** to a public benefit fund distributing to nonprofits impacted by AI, while Elon Musk pledged share distribution to every child in America.</p>
-<p>- **11 additional startups funded** this week across AI code generation, robotics, civil engineering CAD, healthcare, and military logistics, with combined disclosed funding exceeding $1 billion.</p>
-<p>**Studies &amp; Articles**</p>
-<p>- &quot;Kevin Rezvani: How To Start A Business With The Owner of 7th Street Burger&quot; by Adrian Tiu—emphasizes the importance of simply starting rather than over-planning business ventures.</p>
-<p>- &quot;Famesick&quot; by Lena Dunham—a television series that received strong viewership recommendations from the newsletter author.</p>
-<p>- &quot;Seinfeld episode&quot; via Acquired (Spotify podcast)—provided content the author highlighted as worth consuming.</p>
-<p>**Takeaways**</p>
-<p>- Anthropic&apos;s S-1 demonstrates a viable path to profitability for AI labs through capital efficiency and strong unit economics, signaling sustainability beyond headline losses.</p>
-<p>- The launch of multiple personal AI assistants (Claude&apos;s Duet, Snap&apos;s Specs Intelligence) indicates intensifying competition in the AI assistant space; monitoring differentiation will be critical.</p>
-<p>- Media framing of AI&apos;s role in personal life (bonding with children) versus practical applications (housing, healthcare, food delivery) significantly impacts public sentiment—this narrative gap deserves attention from both journalists and tech leaders.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-869">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>hi from monday evening, 5 minutes after i looked out my window and realized it is DARK (at a grand 7:43pm 🥲 where did summer go? the whole day go??)</p>
+<p>the highlight of my week has been testing shortlist with new users + talking to so many of you! we’re continuing to send out rolling invites for tech/startup job seekers who are interested in giving us feedback + early access of shortlist! &lt;3 sign up here</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies:</p>
+<p>Town : Gives teams AI assistants that work across email, calendars, documents, Slack, and CRM systems. Raised a $108 million Series B at a $1 billion valuation co-led by Forerunner Ventures and Menlo Ventures</p>
+<p>Job openings can be found here</p>
+<p>Arda Industries : Builds software that helps manufacturers turn product designs into working automated assembly lines. Raised a $160 million Series A at a $1.5 billion valuation co-led by Altimeter Capital, Accel, and Khosla Ventures</p>
+<p>No job openings but stay tuned !</p>
+<p>Coherence Neuro : Develops implantable neurotechnology intended to detect brain-tumor electrical activity and deliver targeted stimulation. Raised a $45 million Series A co-led by Founders Fund and OpenAI Startup Fund</p>
+<p>Job openings can be found here</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Blacksmith (CI for AI-generated code) 🛠️ → $66M Series C (Job openings here )</p>
+<p>Flapping Airplanes (efficient AI systems) ✈️ → $1B Series A (No job openings but stay tuned !)</p>
+<p>Eka Robotics (touch-based robot intelligence) 🤖 → $150M Series A (Job openings here )</p>
+<p>Mach9 (AI CAD for civil engineers) 🏗️ → $34M Series A (Job openings here )</p>
+<p>Even Healthcare (managed care in India) 🩺 → $50M Series B (No job openings but stay tuned !)</p>
+<p>Watchtower Labs (AI for military logistics) 🛡️ → $35M Seed (Job openings here )</p>
+<p>Different (AI demand generation) 📣 → $48M Seed (Job openings here )</p>
+<p>Tolan (voice-first AI companion) 🗣️ → $30M Financing (No job openings but stay tuned !)</p>
+<p>ASI (AI orchestration for critical ops) 🛰️ → $325M Series C (Job openings here )</p>
+<p>🤓 Best things to read instead of doomscrolling</p>
+<p>All the best things I’ve read this week</p>
+<p>Seinfeld episode by Acquired (Spotify podcast):</p>
+<p>Kevin Rezvani: How To Start A Business With The Owner of 7th Street Burger by Adrian Tiu: sometimes it’s indeed not that serious lol. just start the business 🫡😏</p>
+<p>Famesick by Lena Dunham: I binged the whole. thing. on Saturday. If you loved Girls (and were equally as excited about the reboot), you will love (and I will eagerly discuss with you)</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Anthropic’s S-1 is officially public! They are listing as ANT (!) which I get but for some reason doesn’t feel as powerful as Anthropic feels, lol. Have a video coming out with a bigger breakdown but my inital thoughts are - 1) they’re shockingly capital efficient (they have 93%+ of the money they’ve raised on their balance sheet in cash right now), 2) their customer retention of 900% is INSANE, 3) despite their very large headline loss / infra spend, they’re GAAP operating profit positive (!) and their unit economics are improving over time.</p>
+<p>Claude is jumping into the personal ai assistant game with Duet : it proactively surfaces priorities and works across connected services, aiming to take on more of the follow-through in everyday tasks (sound familiar?). It’s available as a waitlisted research preview for U.S. Pro and Max subscribers within existing usage limits (!)</p>
+<p>If you’ve used it (and especially if you’ve used the others to have as comparison), let me know what you think! I already have a rotation - what’s one more??</p>
+<p>will the AI labs share their wealth?: Musk pledges to give away shares to every child in America and Anthropic’s s-1 confirmed their public benefit fund (where they are putting 5% of their equity into a fund, and its contributions will be given to nonprofits + others impacted by AI). Light on specifics so far, but a story I’m intrigued by / following!</p>
+<p>🤝 Cool things from this community</p>
+<p>[new experiment!] every week I want to highlight cool projects, opportunities, fundings, etc from this community! these are free and are curated for things that are the most helpful/inspiring/interesting for other members of this group. for more context and to submit any cool projects etc, please see here ! (they’ll be reviewed on a rolling basis every Sunday(ish))</p>
+<p>(Please note a feature here is not an explicit endorsement unless specifically stated — I do light diligence but given time/resource constraints, am not doing rigorous diligence (so please do your own research before spending lots of time and money, etc.)</p>
+<p>Black Mirror meets Nathan Fielder? The Replica is a new indie psychological thriller exploring AI, relationships, and what happens when technology makes you question what’s real. definitely one for the AI-curious 🎬 Watch the trailer:</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>wild if true. someone more security and privacy savvy than me pls explain</p>
+<p>this article made me upset (like it did a lot of other people on twitter, lol). it’s headlines and opening sentences like this from the media that further push the anti-ai sentiment between “tech elites” and “everybody else” (and i’m extra disappointed that this narrative is being pushed under the guise of a closing-gender-ai-gap narrative).</p>
+<p>i’m sure marissa mayer actually said this. i also know it was a selective choice to feature it so front and center. and the backlash is one i (and any smart journalist or tech exec) could’ve predicted considering the backlash to sam’s tweet from just a few months ago (below)</p>
+<p>people don’t want ai to help them “bond” with their kids (lol). we want ai for cheaper and better housing/healthcare/food delivery and opportunity (and this lack of acknowledgment/understanding, or maybe a purposeful intent to ignore this, is why the average american has such a deeply negative sentiment of ai especially when compared to many of our peers abroad. SAD.)</p>
+<p>(and for the record i am a marissa mayer fan/supporter and am rooting for her/Dazzle!)</p>
+<p>would you believe me if i told you this was snap’s office in NYC (on a high floor of a crazy high skyscraper no less??). i’m ready to move in</p>
+<p>an underrated fact: snap (like all the other big tech co’s ;)) is building a personal assistant called specs intelligence (no glasses required)! they have a v cool team working on it, and am excited to see the snap ecosystem to continue evolving</p>
+<p>sometimes ChatGPT is my favorite product in the world and sometimes it’s my 13th reason lol</p>
+<p>&lt;3 until next week!</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
     </item>
     <item>
       <title>Why creating content is one of the best tools for growing a business</title>
       <link>https://catgptnewsletter.beehiiv.com/p/the-single-most-important-piece-of-advice-i-give-to-cat-labs-founders</link>
       <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/the-single-most-important-piece-of-advice-i-give-to-cat-labs-founders</guid>
       <author>CatGPT (newsletter)</author>
-      <category>Finance &amp; Business</category>
+      <category>Newsletter</category>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/the-single-most-important-piece-of-advice-i-give-to-cat-labs-founders">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Finance &amp; Business</p>
-<p>**Core Thesis**</p>
-<p>Content creation is one of the most effective growth strategies for building a business because it simultaneously showcases your idea, identifies your target audience, and provides direct feedback on market resonance. The primary barrier to success is not skill but willingness to publish despite discomfort and imperfection.</p>
-<p>**Key Points**</p>
-<p>- Content creation delivers three simultaneous benefits: visibility for your idea, audience discovery, and real-time feedback on what resonates—all accessible from a phone.</p>
-<p>- The core skill required is simply &quot;being willing to hit publish&quot;; you already possess the most critical asset: something worth saying based on your understanding of a customer problem.</p>
-<p>- Publishing imperfect content provides learning opportunities through retrospective analysis—identifying structural weaknesses (e.g., slow pacing in the first 20 seconds) that can be systematized in future content.</p>
-<p>- Incremental improvements in content quality accumulate over time into noticeably better communication and shareable work as publishing frequency increases.</p>
-<p>- Comfort with content creation increases with repetition; regular recording and publishing reduces anxiety about appearance and shifts focus toward sharing ideas with an engaged community.</p>
-<p>**Studies &amp; Articles**</p>
-<p>None mentioned.</p>
-<p>**Takeaways**</p>
-<p>- Start publishing content immediately rather than waiting until you feel fully prepared; imperfect publication is the prerequisite for learning and improvement.</p>
-<p>- Treat early underperforming content as diagnostic data—review what didn&apos;t work (pacing, hook strength, clarity) and systematically apply lessons to subsequent pieces.</p>
-<p>- Recognize that your domain expertise and customer insight already qualify you to create valuable content; focus on iteration rather than acquiring new foundational skills.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/the-single-most-important-piece-of-advice-i-give-to-cat-labs-founders">📰 Open original</a></p><hr/><p>If you’re building something, creating content is genuinely one of the best hacks for getting people to care about it. In one swoop, you get to:</p>
+<p>1. Put your idea in front of people</p>
+<p>2. Find the people who might actually use it</p>
+<p>3. Get feedback on what resonates and what doesn’t</p>
+<p>That is an INCREDIBLE thing to be able to do from your phone.</p>
+<p>The part that trips people up is that you have to be willing to look a little embarrassing on the internet. Which, understandably, is nobody&apos;s favorite. But a huge part of how I built my audience was simply being willing to put myself on camera and publish, and I really want you to understand that you can do this too.</p>
+<p>**The only skill it takes is being willing to hit publish**</p>
+<p>Whether you’re building a personal brand or talking about your company, it’s easy to imagine you need to become a whole different type of person first. Like someone who speaks perfectly, knows what to do with their hands, or can pull off fancy video edits.</p>
+<p>In reality, you already have the most important part of creating content… something worth saying. You understand a problem well enough to try to build a business around it. You know what your customers struggle with and why your idea could help. That is worth communicating!</p>
+<p>The delivery takes practice. I certainly still cringe looking back at some of my older videos. However it is exactly this, publishing even when I didn’t feel comfortable, that gave me the reps to make the content I make today.</p>
+<p>**Learn from what you put out there**</p>
+<p>Note: the previous step is a prerequisite here. You have to put content out there to learn from it. Once you do though, you have something to look back on and figure out what to improve.</p>
+<p>If you post a video and it goes absolutely nowhere, that’s okay! We’ve all been there. Watch it back a week later and try to understand why. You might realize you spent the first 20 seconds explaining the backstory before getting to the thing anyone would actually care about. Next time, improve by getting to the point quicker.</p>
+<p>You might not immediately see a jump in views, but those little improvements do add up. Over time, you’ll start noticing that you’re explaining things more clearly and making videos you’re actually proud to share.</p>
+<p>**It gets easier the more you do it**</p>
+<p>The more you record and publish, the less of a big deal it becomes. You spend less time thinking about how you look and more time getting excited to share your thoughts with people who care about the same things you do.</p>
+<p>I hope this is the confidence boost you needed to start putting yourself out there and sharing your ideas online. And if you’re still not feeling quite confident enough, do it anyway :)</p>
+<p>———————————————————————————</p>
+<p>_Sponsored_</p>
+<p>**Presented by Lovable**</p>
+<p>View image: (</p>
+<p>Follow image link: (</p>
+<p>Caption:</p>
+<p>Whenever I meet someone who&apos;s ready to graduate from using AI as a chatbot or a workflow automation tool and actually start building, Lovable is the first thing I point them to. It&apos;s a software creation tool, and it&apos;s one of the easiest on-ramps I&apos;ve found for taking an idea out of your head and turning it into a real, working product.</p>
+<p>What most people don&apos;t realize until they try is that after the fun part of building a pretty UI, you also have to figure out hosting, deployment, servers, authentication, and security. Lovable has tools for all of that built in, which takes so much of the stress off for people who just want to focus on creating.</p>
+<p>We also walk the walk here at Cat Labs-- the interest form and CRM we use every single day to run the business are built on Lovable.</p>
+<p>Check out [Lovable]( for yourself!</p>
+<p>———————————————————————————</p>
+<p>———</p>
+<p>You are reading a plain text version of this post. For the best experience, copy and paste this link in your browser to view the post online:</p>]]></description>
     </item>
     <item>
       <title>How to build AI projects without overspending</title>
       <link>https://catgptnewsletter.beehiiv.com/p/how-to-build-better-ai-tools-for-less</link>
       <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/how-to-build-better-ai-tools-for-less</guid>
       <author>CatGPT (newsletter)</author>
-      <category>Tech &amp; AI</category>
+      <category>Newsletter</category>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/how-to-build-better-ai-tools-for-less">📰 Open original</a></p><hr/><p>**Category**</p>
-<p>Tech &amp; AI</p>
-<p>**Core Thesis**</p>
-<p>Building AI-powered tools doesn&apos;t require defaulting to expensive frontier LLMs like GPT-4 or Claude; there are multiple cost-effective alternatives available depending on your specific use case. By strategically choosing the right model or approach for each task, developers can significantly reduce costs while maintaining performance as their products scale.</p>
-<p>**Key Points**</p>
-<p>- Jev, a specialized decision-making model, costs $0.042 per million input tokens versus $2 for GPT-6 Sol—a 98% cost reduction—with free output tokens, making it ideal for classification tasks like appointment booking workflows.</p>
-<p>- OpenAI&apos;s Decisions API powered by GPT-6 Luna offers similar cost savings for multiple-choice decisions without generating full text responses.</p>
-<p>- Open-weight models like Google&apos;s Gemma can be downloaded and run locally, eliminating per-token provider fees; while slightly less capable than frontier models, they remain effective for specific tasks like meeting note summarization.</p>
-<p>- Traditional machine learning approaches (classifiers, regression models, clustering) remain viable and cost-effective when you have labeled training data and a narrow, predictable task with consistent inputs.</p>
-<p>- The strategy of offloading small decisions to cheaper models while using LLMs for complex work compounds savings across thousands of users.</p>
-<p>**Studies &amp; Articles**</p>
-<p>None mentioned.</p>
-<p>**Takeaways**</p>
-<p>- Audit your AI application&apos;s workflows to identify which tasks actually require frontier LLM capabilities versus which could use specialized, cheaper models or traditional ML approaches.</p>
-<p>- Evaluate open-weight models and specialized APIs as viable alternatives to reduce per-token costs at scale, particularly for classification and decision-making functions.</p>
-<p>- If you have labeled historical data (customer support tickets, sales records, customer segments), consider training small specialized models as a faster and cheaper alternative to general-purpose LLMs.</p>
-<p>**Relevance Score**</p>
-<p>8</p>]]></description>
+      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/how-to-build-better-ai-tools-for-less">📰 Open original</a></p><hr/><p>If you’re building an AI-powered tool right now, it’s easy to assume your primary design decision is “which OpenAI model?” or “which Anthropic model?” With large language models being the general-purpose solution to what feels like literally ANY problem we have, it’s tempting to make them the intelligence layer for everything we build.</p>
+<p>But once you’re trying to make something fast, affordable, and useful enough for people to use every day, there’s a whole world of other options worth knowing about.</p>
+<p>_FYI: this newsletter gets a little technical, but if you’re figuring out how to make your AI-powered tool faster and more affordable as it grows, it’s for you! And even if you’re newer to building, trying to understand what’s happening under the hood can be fun and help you make smarter choices for your projects._</p>
+<p>**Jev: the hot new bombshell that just entered the villa**</p>
+<p>If you’re building an  app that needs to make lots of multiple-choice decisions, Jev is worth checking out. Its input tokens cost about 98% less than GPT-6 Sol’s. That’s $0.042 versus $2 per million input tokens, with free output (incredible in this economy).</p>
+<p>[Jev, from TypeSafe AI]( is designed to choose between options, return scores, and estimate whether statements are true, with an indication of how sure it is. You can’t have an open-ended conversation with it, but you can use it for the little decisions happening behind one.</p>
+<p>Imagine you’re building an appointment-booking assistant. It needs to identify whether someone wants a new booking vs. is just rescheduling. You could use Jev for that classification while an LLM handles the conversation. Across thousands of users, that small decision to offload some work to a cheaper model adds up.</p>
+<p>OpenAI also now offers a[ Decisions API]( powered by GPT-6 Luna, for similar tasks at a lower cost than its general-purpose models. Both are worth knowing about when your app needs to pick an answer without generating a full written response every time.</p>
+<p>**You can also run an open-weight model yourself**</p>
+<p>A model’s weights are the numerical parameters it learns during training, and they’re a big part of what makes it behave the way it does. With models from companies like OpenAI and Anthropic, you generally pay to access them through the company’s service. Open-weight models make those parameters available to download and, depending on the license, run or adapt yourself.</p>
+<p>These can still be LLMs, but the difference is how you access and use them.</p>
+<p>Google’s Gemma models are one example. You can[ run them yourself]( and[ fine-tune them for particular tasks]( You still pay for computing, but you avoid a provider’s per-token fees which generally works out to be the cheaper option at scale.</p>
+<p>Anecdotally, I’ve found open-weight models can feel behind the newest frontier releases. But given how good models are getting, “a little behind” can still be REALLY useful for a specific task. If your app just needs good summaries of meeting notes, for example, an open-weight model might be all you need.</p>
+<p>**And traditional machine learning still exists!**</p>
+<p>We had useful AI long before ChatGPT and Claude came onto the scene. And if you already have good examples of a predictable task, you may be able to train a small model specifically for it.</p>
+<p>Say you have thousands of support messages correctly labeled “shipping,” “setup,” or “returns.” You could[ train a classifier]( to recognize those categories using patterns in your examples.</p>
+<p>Regression models can also be used to predict numbers, like next week’s sales from historical sales data. Similarly, clustering methods are the original way of finding similar groups for things like identifying similar customers or recommending products.</p>
+<p>These approaches are worth trying when the job is narrow, the inputs are fairly consistent, and you have representative data to work with. A small model can be a huge win when it comes to being fast and inexpensive to run.</p>
+<p>———————————————————————————</p>
+<p>AI has made you a builder, which means you get to make the decisions about how your product works, too. You don’t have to stick with whatever model your tool picked by default.</p>
+<p>A good engineer would look at the job to be done and choose a model that makes sense for it. You should be doing the same. And hopefully, after reading this, you feel a little more equipped to explore your options :)</p>
+<p>———————————————————————————</p>
+<p>_Sponsored_</p>
+<p>**Presented by Ramp**</p>
+<p>View image: (</p>
+<p>Follow image link: (</p>
+<p>Caption:</p>
+<p>When you’re building something you’re passionate about, finding ways to spend money is easy _(cries in oversized CatGPT-branded scissors)_. At Cat Labs, there’s always a new tool I want to try, equipment we need for a project, or an event I want to bring people together for. Keeping track of all the spending and receipts afterward? Less fun, and incredibly time consuming.</p>
+<p>Enter Ramp. Swipe your Ramp card, and Ramp automatically matches receipts, categorizes purchases, and routes expenses for approval. That means less time searching for receipts, and more time for the things I actually want to be working on.</p>
+<p>And for the AI side, Ramp’s[ token spend management]( brings spending across providers and models into one dashboard, so you can see what you’re spending and what’s driving it.</p>
+<p>Whether it’s supplies for the next event or tokens for the next experiment, having a clearer picture of spending makes running Cat Labs a little easier.</p>
+<p>Ramp helped power our recent Cat Labs launch party and continues to be a huge help in keeping our business spending organized. If you’re building something too,[ check out Ramp](</p>
+<p>View image: (</p>
+<p>Caption: 📍 Cat Labs</p>
+<p>———————————————————————————</p>
+<p>———</p>
+<p>You are reading a plain text version of this post. For the best experience, copy and paste this link in your browser to view the post online:</p>]]></description>
     </item>
   </channel>
 </rss>
