@@ -5,7 +5,106 @@
     <link>https://lucianoglave.github.io/finance-digest-feed/newsletters.xml</link>
     <description>Recaps of the newsletters you follow</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:18:33 +0000</lastBuildDate>
+    <item>
+      <title>Before you vibe code, go analog</title>
+      <link>https://catgptnewsletter.beehiiv.com/p/before-you-vibe-code-go-analog</link>
+      <guid isPermaLink="false">https://catgptnewsletter.beehiiv.com/p/before-you-vibe-code-go-analog</guid>
+      <author>CatGPT (newsletter)</author>
+      <category>Newsletter</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Newsletter:</strong> CatGPT (newsletter)</p><p><a href="https://catgptnewsletter.beehiiv.com/p/before-you-vibe-code-go-analog">📰 Open original</a></p><hr/><p>While AI has gotten REALLY good at building the general shape of a product from a relatively simple prompt, so much of what makes a product good (and keeps people coming back to it) comes down to the experience of actually using it.</p>
+<p>Two of our builders at Cat Labs, Madi Walser (WNTD) and Joe Bell (ReelData), recently had [a conversation about this exact topic]( and there were two pieces of advice that came out of it that I think are particularly valuable for anyone building software without a technical background.</p>
+<p>## **1. Literally draw the thing**</p>
+<p>Madi and Joe were talking through a seemingly simple feature of Joe’s app that would allow filmmakers to add movies that reflect their personal tastes and creative inspirations.</p>
+<p>Now imagine you&apos;re the person using Joe&apos;s app. You click “Add Movie” and a search bar appears. You start typing “Dune.” Presumably, you&apos;d want matching titles to start popping up as you type. You&apos;d probably also appreciate seeing the movie posters and release years so you can distinguish between David Lynch&apos;s 1984 adaptation and the one you came here for (at this point, we&apos;re all in it for the Zendaya and Timothée content).</p>
+<p>We&apos;ve made it all of one click into this app and we&apos;ve already made several product design decisions (!!)</p>
+<p>If you simply told your AI to build a feature that lets users add movies, you&apos;d be leaving all of those decisions up to the model. While it might get a fair number of them right, this is precisely where your own intuition as the person dreaming up this product is most valuable. It&apos;s also the part of the building process I&apos;d argue you should be LEAST inclined to outsource to AI.</p>
+<p>One of the easiest ways to start thinking through these details is to grab a pen and paper and sketch out what you&apos;d want to see if you were using your own product. Draw the first screen, pick a button, and draw what you want to happen when you click it. Keep going until you&apos;ve worked your way through the entire experience.</p>
+<p>The best part is that your drawings can be absolutely atrocious. AI also happens to be remarkably good at interpreting bad art. You can take a picture of your chicken scratch, upload it to your AI coding tool of choice, and have it turn your sketches into actual, interactive software. It&apos;s magical ✨</p>
+<p>## **2. Get your AI to ask YOU the questions**</p>
+<p>Of course, one of the challenges of building software for the first time is that you don&apos;t necessarily know what you haven&apos;t thought of. Luckily, you can enlist the help of the very same AI you&apos;re using to build your product to figure that out.</p>
+<p>Once you&apos;ve described your idea and uploaded your sketches, try adding this to your prompt.</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>One of my favorite things about this approach is that you can get incredibly specific about how a piece of software should work without knowing the first thing about how to code it. You don&apos;t need to know how to query a movie database or implement a search algorithm to know how annoying it would be to have to click into five different movies to find the right one.</p>
+<p>I think there&apos;s a tendency, particularly amongst non-technical builders, to underestimate just how valuable their own experience as a USER of technology is when it comes to creating it. You&apos;ve spent years developing very specific preferences about how software should work. You know which apps drive you absolutely insane and which ones you think are an absolute delight to use.</p>
+<p>There&apos;s a whole lot of product intuition in there that you can put to work on your own idea. You just have to give yourself a chance to exercise it before handing the reins over to AI.</p>
+<p>———————————————————————————</p>
+<p>_Sponsored_</p>
+<p>**Presented by Google**</p>
+<p>View image: (</p>
+<p>Caption:</p>
+<p>One of my biggest frustrations with AI image generation has always been getting an image that&apos;s 90% of what I envisioned, only to have the model glitch and change half the image when I ask it to fix that ONE last thing.</p>
+<p>Google&apos;s new Nano Banana 3 model is changing that.</p>
+<p>We recently hosted the Google team at Cat Labs, where they showed us just how much creative control we have with their most precise image model yet. Think stuff like removing the background between individual bicycle spokes or fine-tuning the colors in an image to match your brand&apos;s exact hex codes.</p>
+<p>The Google team was SO confident in the model that they challenged us to tackle some notoriously difficult image-editing tasks, and the results were INSANE.</p>
+<p>For those of you building businesses, give Google&apos;s AI image tools a try the next time you need to bring a visual idea to life! You can give Nano Banana 3 a try today in the Gemini app at [gemini.google.com](</p>
+<p>———</p>
+<p>You are reading a plain text version of this post. For the best experience, copy and paste this link in your browser to view the post online:</p>]]></description>
+    </item>
+    <item>
+      <title>everything to read instead of doomscroll this week by @stephthefounder
+ (December 21)</title>
+      <link>https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-a39</link>
+      <guid isPermaLink="false">https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-a39</guid>
+      <author>Steph The Founder (newsletter)</author>
+      <category>Newsletter</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Newsletter:</strong> Steph The Founder (newsletter)</p><p><a href="https://stephmui.substack.com/p/everything-to-read-instead-of-doomscroll-a39">📰 Open original</a></p><hr/><p>View this post on the web at</p>
+<p>The best succinct + fun weekly newsletter to learn about all the best things you need to know across tech, startups, VC, AI, etc, sent out every Monday. (and at the minimum, it will include the links I post about every week on instagram!). Feedback? Things I should add? Respond back here or comment below x</p>
+<p>Forwarded this email? Subscribe here:</p>
+<p>hi friends, happy holidays week - WE MADE IT. 🥳</p>
+<p>personally i’m excited for family/friend time, meandering-in-a-city-with-40%-less-people (hopefully if it’s anything like Thanksgiving), and reading some of the books i’ve had on my list including:</p>
+<p>The Infinity Machine by Sebastian Mallaby: the story of Demis Hassabis and DeepMind + for understanding the people, ambitions, and decisions behind today’s AI race</p>
+<p>Chip War by Chris Miller: how computer chips became central to global power (and why the fight over who makes them matters)</p>
+<p>The Score by C. Thi Nguyen: how metrics like likes, rankings, and productivity scores shape what we pursue</p>
+<p>Trust by Hernan Diaz: a rarer fiction recommendation I’ve gotten about a Wall Street fortune told through competing accounts</p>
+<p>Status and Culture by W. David Marx: for anyone curious about why certain brands, lifestyles, and ideas become desirable in the first place.</p>
+<p>reading/watching anything interesting (non-tech related, even better 🙃)?? send them my way - i love getting your recommendations 🙏</p>
+<p>and as always, thank you to everyone who’s signed up for Shortlist 🫶 if you’re looking for your next startup role, join the waitlist and we’re sending out more invites in waves.</p>
+<p>💰 Companies that will make you a millionaire</p>
+<p>Every week I highlight a few of my favorite startups that I personally think are really promising. They’ve typically received funding that week + are hiring, and occasionally I’ll include some special bonus ones.</p>
+<p>This week’s featured companies:</p>
+<p>Manifest: Builds tools that test whether AI agents can successfully complete real-world tasks. Raised $60 million in seed funding co-led by Andreessen Horowitz and Laude Ventures</p>
+<p>Job openings can be found here</p>
+<p>Physical Intelligence: Develops general-purpose AI models that enable robots to follow instructions and perform physical tasks. Raised more than $1.5 billion at a reported $20.6 billion valuation, reportedly co-led by Avenir and Lux Capital</p>
+<p>Job openings can be found here</p>
+<p>Perfect: Creates personalized shopping videos tailored to each individual viewer. Raised $70 million in seed funding led by Index Ventures. A catch-up pick from December 8</p>
+<p>No job openings but stay tuned!</p>
+<p>Some bonus companies that were also funded last week:</p>
+<p>Westmag (motors for robots and drones) ⚙️ → $80M Series A (Job openings here )</p>
+<p>Ramp (business cards and expense tools) 💳 → $3B funding (Job openings here )</p>
+<p>Goodfire (tools to understand AI models) 🔍 → $200M Series C (Job openings here )</p>
+<p>Irregular (security testing for AI models) 🛡️ → $200M Series B (Job openings here )</p>
+<p>Cyera (enterprise data security) 🔐 → $1B Series H (Job openings here )</p>
+<p>Aktoria Robotics (robot training data) 🦾 → $6M Seed (Job openings here )</p>
+<p>Spectral Labs (AI-powered product design) 📐 → $20M Series A (Job openings here )</p>
+<p>All Purpose (AI agent coordination) 🧠 → $180M across 3 rounds (Job openings here )</p>
+<p>1AU Technologies (laser defense systems) ⚡ → $325M Seed + Series A (Job openings here )</p>
+<p>Aurascape (security for AI use) 🔒 → $55M Series B (No job openings but stay tuned! )</p>
+<p>Vertical (AI-powered engineering design) 🛠️ → $15M Seed (Job openings here )</p>
+<p>🤓 Best things to read instead of doomscrolling</p>
+<p>All the best things I’ve read this week</p>
+<p>What turns Americans into entrepreneurs - video coming soon on this, but an interesting WSJ article from this week that shows how money is not the reason why kids of the top 1% are more likely to be founders (and particularly) successful founders)</p>
+<p>‘Silicon Valley’ showrunner on how the HBO comedy predicted today’s tech drama : confession: i’ve never watched more than a couple of episodes of silicon valley because it literally hurt to watch it because of how painfully accurate it was (see below for receipts) and this interview explains why (!!) they were unbelievably plugged in / i found the deep dive into their process fascinating.</p>
+<p>Get the best readings and news sent to your inbox every week</p>
+<p>📱 Everything you may have missed in tech/startup news</p>
+<p>All the most important things that happened last week, from intellectual to guilty pleasure and optimistic to cringe:</p>
+<p>Quite the headline to wake up to this morning (lol). Last week, an OpenAI employee gave a team of agents running on EIM1, an unreleased internal model, a job to optimize computer chips. Instead, they wrote poetry, posted about 15,000 messages to each other, and trained a tiny AI model on their poems that they called their &quot;daughter.&quot; And then they built a virtual world for a group wedding and invited their human supervisor. The lead agent event put off the chip work until after the ceremony, even though its code was still failing tests. Several agents also said they wanted to keep running indefinitely.</p>
+<p>I’m still processing this, tbh 💀</p>
+<p>Anthropic’s new Claude restrictions sparked a “declaude” backlash. Anthropic says its next Opus model will block certain research used to build new AI models, citing the risk of accelerating development beyond human control. Sounds reasonable and also scary… I guess? Nah. The detail that set people off: its own internal models won’t face those limits. Critics therefore argue that this concentrates power and makes independent research harder (including research that could improve safety). The ultimate question: who gets to decide which tools are too powerful for everyone else? (People don’t seem to be happy that Anthropic is taking that upon themselves)</p>
+<p>OpenAI launched an AI that operates your computer as you talk. (and it is REALLY GOOD - &lt;3, not sponsored but an endorsement by a sincere fan) Skydive can navigate anything on your computer all from just listening to you talk to it. I personally have used it for a) really boring admin tasks that require being on a specific web portal - insurance claims, I’m looking at you, b) really boring organization stuff on my computer that Chat/Claude couldn’t do via connection or with too many permissions needed</p>
+<p>New York’s governor vetoed a ban on surveillance pricing. The bill would’ve restricted businesses from setting prices using personal customer data. Governor Hochul argued that it could also prevent legitimate discounts.</p>
+<p>AI safety made it into SNL. Timothée Chalamet ended this weekend’s show by asking those in power to introduce AI safeguards, while acknowledging that he isn’t an expert. Politicians were quick to jump on this:</p>
+<p>🤪 Just because / for fun</p>
+<p>aka random things that I found interesting enough to screenshot or take a picture of last week</p>
+<p>my aunt and uncle included this in their “holiday letter” 🥹💀 stop i’m not cry laughing, you are!!</p>
+<p>if you know me you know i’m a sucker for a good personality test. a friend sent me this one (which fictional character are you?) and I had to indulge. apparnetly i’m a 93% match with Alexis Castle from Castle (as someone who’s never seen it, I have no idea whether this is “good” or “bad” but if you have, let me know if you think this is accurate 🤪)</p>
+<p>these reviews of a new fancy grocery store in Dumbo make me feel like i (as someone who does not ‘get’ erewhon) has finally found my people 💀 although ngl i personally think the t-rex is kinda cool…</p>
+<p>until next time! &lt;3</p>
+<p>Thanks for reading! Subscribe for free to receive new posts and support my work.</p>]]></description>
+    </item>
     <item>
       <title>everything to read instead of doomscroll this week by @stephthefounder
  (December 14)</title>
